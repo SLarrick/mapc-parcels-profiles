@@ -1,0 +1,3161 @@
+{
+  "1": {
+    "town": "Abington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/abington_parcels.geojson",
+    "geojson_size": "1.45 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/abington_parcels.gpkg",
+    "gpkg_size": "4.72 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/abington_parcels_map.geojson",
+    "map_size": "0.53 MB"
+  },
+  "2": {
+    "town": "Acton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/acton_parcels.geojson",
+    "geojson_size": "2.31 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/acton_parcels.gpkg",
+    "gpkg_size": "8.74 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/acton_parcels_map.geojson",
+    "map_size": "1.09 MB"
+  },
+  "3": {
+    "town": "Acushnet",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/acushnet_parcels.geojson",
+    "geojson_size": "1.41 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/acushnet_parcels.gpkg",
+    "gpkg_size": "5.14 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/acushnet_parcels_map.geojson",
+    "map_size": "0.64 MB"
+  },
+  "4": {
+    "town": "Adams",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/adams_parcels.geojson",
+    "geojson_size": "0.96 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/adams_parcels.gpkg",
+    "gpkg_size": "3.29 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/adams_parcels_map.geojson",
+    "map_size": "0.37 MB"
+  },
+  "5": {
+    "town": "Agawam",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/agawam_parcels.geojson",
+    "geojson_size": "2.62 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/agawam_parcels.gpkg",
+    "gpkg_size": "9.29 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/agawam_parcels_map.geojson",
+    "map_size": "0.94 MB"
+  },
+  "6": {
+    "town": "Alford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/alford_parcels.geojson",
+    "geojson_size": "0.16 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/alford_parcels.gpkg",
+    "gpkg_size": "0.64 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/alford_parcels_map.geojson",
+    "map_size": "0.07 MB"
+  },
+  "7": {
+    "town": "Amesbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/amesbury_parcels.geojson",
+    "geojson_size": "1.45 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/amesbury_parcels.gpkg",
+    "gpkg_size": "5.27 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/amesbury_parcels_map.geojson",
+    "map_size": "0.50 MB"
+  },
+  "8": {
+    "town": "Amherst",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/amherst_parcels.geojson",
+    "geojson_size": "2.19 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/amherst_parcels.gpkg",
+    "gpkg_size": "8.13 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/amherst_parcels_map.geojson",
+    "map_size": "1.10 MB"
+  },
+  "9": {
+    "town": "Andover",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/andover_parcels.geojson",
+    "geojson_size": "5.32 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/andover_parcels.gpkg",
+    "gpkg_size": "20.16 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/andover_parcels_map.geojson",
+    "map_size": "3.32 MB"
+  },
+  "10": {
+    "town": "Arlington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/arlington_parcels.geojson",
+    "geojson_size": "2.86 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/arlington_parcels.gpkg",
+    "gpkg_size": "11.18 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/arlington_parcels_map.geojson",
+    "map_size": "0.80 MB"
+  },
+  "11": {
+    "town": "Ashburnham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashburnham_parcels.geojson",
+    "geojson_size": "1.04 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashburnham_parcels.gpkg",
+    "gpkg_size": "3.97 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashburnham_parcels_map.geojson",
+    "map_size": "0.47 MB"
+  },
+  "12": {
+    "town": "Ashby",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashby_parcels.geojson",
+    "geojson_size": "0.61 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashby_parcels.gpkg",
+    "gpkg_size": "2.11 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashby_parcels_map.geojson",
+    "map_size": "0.31 MB"
+  },
+  "13": {
+    "town": "Ashfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashfield_parcels.geojson",
+    "geojson_size": "0.47 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashfield_parcels.gpkg",
+    "gpkg_size": "1.75 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashfield_parcels_map.geojson",
+    "map_size": "0.26 MB"
+  },
+  "14": {
+    "town": "Ashland",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashland_parcels.geojson",
+    "geojson_size": "1.41 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashland_parcels.gpkg",
+    "gpkg_size": "5.32 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ashland_parcels_map.geojson",
+    "map_size": "0.56 MB"
+  },
+  "15": {
+    "town": "Athol",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/athol_parcels.geojson",
+    "geojson_size": "1.63 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/athol_parcels.gpkg",
+    "gpkg_size": "5.25 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/athol_parcels_map.geojson",
+    "map_size": "0.70 MB"
+  },
+  "16": {
+    "town": "Attleboro",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/attleboro_parcels.geojson",
+    "geojson_size": "4.10 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/attleboro_parcels.gpkg",
+    "gpkg_size": "12.86 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/attleboro_parcels_map.geojson",
+    "map_size": "1.51 MB"
+  },
+  "17": {
+    "town": "Auburn",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/auburn_parcels.geojson",
+    "geojson_size": "1.89 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/auburn_parcels.gpkg",
+    "gpkg_size": "6.10 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/auburn_parcels_map.geojson",
+    "map_size": "0.74 MB"
+  },
+  "18": {
+    "town": "Avon",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/avon_parcels.geojson",
+    "geojson_size": "0.54 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/avon_parcels.gpkg",
+    "gpkg_size": "1.89 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/avon_parcels_map.geojson",
+    "map_size": "0.21 MB"
+  },
+  "19": {
+    "town": "Ayer",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ayer_parcels.geojson",
+    "geojson_size": "0.88 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ayer_parcels.gpkg",
+    "gpkg_size": "3.39 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ayer_parcels_map.geojson",
+    "map_size": "0.40 MB"
+  },
+  "20": {
+    "town": "Barnstable",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/barnstable_parcels.geojson",
+    "geojson_size": "7.29 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/barnstable_parcels.gpkg",
+    "gpkg_size": "28.03 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/barnstable_parcels_map.geojson",
+    "map_size": "2.89 MB"
+  },
+  "21": {
+    "town": "Barre",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/barre_parcels.geojson",
+    "geojson_size": "0.80 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/barre_parcels.gpkg",
+    "gpkg_size": "2.92 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/barre_parcels_map.geojson",
+    "map_size": "0.33 MB"
+  },
+  "22": {
+    "town": "Becket",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/becket_parcels.geojson",
+    "geojson_size": "0.97 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/becket_parcels.gpkg",
+    "gpkg_size": "3.98 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/becket_parcels_map.geojson",
+    "map_size": "0.47 MB"
+  },
+  "23": {
+    "town": "Bedford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bedford_parcels.geojson",
+    "geojson_size": "1.37 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bedford_parcels.gpkg",
+    "gpkg_size": "4.98 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bedford_parcels_map.geojson",
+    "map_size": "0.63 MB"
+  },
+  "24": {
+    "town": "Belchertown",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/belchertown_parcels.geojson",
+    "geojson_size": "1.75 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/belchertown_parcels.gpkg",
+    "gpkg_size": "6.64 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/belchertown_parcels_map.geojson",
+    "map_size": "0.77 MB"
+  },
+  "25": {
+    "town": "Bellingham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bellingham_parcels.geojson",
+    "geojson_size": "1.84 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bellingham_parcels.gpkg",
+    "gpkg_size": "6.94 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bellingham_parcels_map.geojson",
+    "map_size": "0.82 MB"
+  },
+  "26": {
+    "town": "Belmont",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/belmont_parcels.geojson",
+    "geojson_size": "1.77 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/belmont_parcels.gpkg",
+    "gpkg_size": "7.06 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/belmont_parcels_map.geojson",
+    "map_size": "0.82 MB"
+  },
+  "27": {
+    "town": "Berkley",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/berkley_parcels.geojson",
+    "geojson_size": "0.97 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/berkley_parcels.gpkg",
+    "gpkg_size": "3.74 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/berkley_parcels_map.geojson",
+    "map_size": "0.51 MB"
+  },
+  "28": {
+    "town": "Berlin",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/berlin_parcels.geojson",
+    "geojson_size": "0.45 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/berlin_parcels.gpkg",
+    "gpkg_size": "1.66 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/berlin_parcels_map.geojson",
+    "map_size": "0.19 MB"
+  },
+  "29": {
+    "town": "Bernardston",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bernardston_parcels.geojson",
+    "geojson_size": "0.49 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bernardston_parcels.gpkg",
+    "gpkg_size": "1.70 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bernardston_parcels_map.geojson",
+    "map_size": "0.26 MB"
+  },
+  "30": {
+    "town": "Beverly",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/beverly_parcels.geojson",
+    "geojson_size": "3.30 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/beverly_parcels.gpkg",
+    "gpkg_size": "12.02 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/beverly_parcels_map.geojson",
+    "map_size": "1.29 MB"
+  },
+  "31": {
+    "town": "Billerica",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/billerica_parcels.geojson",
+    "geojson_size": "4.23 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/billerica_parcels.gpkg",
+    "gpkg_size": "17.65 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/billerica_parcels_map.geojson",
+    "map_size": "1.85 MB"
+  },
+  "32": {
+    "town": "Blackstone",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/blackstone_parcels.geojson",
+    "geojson_size": "0.83 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/blackstone_parcels.gpkg",
+    "gpkg_size": "2.99 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/blackstone_parcels_map.geojson",
+    "map_size": "0.28 MB"
+  },
+  "33": {
+    "town": "Blandford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/blandford_parcels.geojson",
+    "geojson_size": "0.37 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/blandford_parcels.gpkg",
+    "gpkg_size": "1.35 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/blandford_parcels_map.geojson",
+    "map_size": "0.20 MB"
+  },
+  "34": {
+    "town": "Bolton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bolton_parcels.geojson",
+    "geojson_size": "0.77 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bolton_parcels.gpkg",
+    "gpkg_size": "2.62 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bolton_parcels_map.geojson",
+    "map_size": "0.37 MB"
+  },
+  "35": {
+    "town": "Boston",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boston_parcels.geojson",
+    "geojson_size": "26.85 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boston_parcels.gpkg",
+    "gpkg_size": "95.38 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boston_parcels_map.geojson",
+    "map_size": "8.04 MB"
+  },
+  "36": {
+    "town": "Bourne",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bourne_parcels.geojson",
+    "geojson_size": "3.27 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bourne_parcels.gpkg",
+    "gpkg_size": "11.82 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bourne_parcels_map.geojson",
+    "map_size": "1.49 MB"
+  },
+  "37": {
+    "town": "Boxborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boxborough_parcels.geojson",
+    "geojson_size": "0.47 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boxborough_parcels.gpkg",
+    "gpkg_size": "1.88 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boxborough_parcels_map.geojson",
+    "map_size": "0.17 MB"
+  },
+  "38": {
+    "town": "Boxford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boxford_parcels.geojson",
+    "geojson_size": "0.98 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boxford_parcels.gpkg",
+    "gpkg_size": "3.50 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boxford_parcels_map.geojson",
+    "map_size": "0.45 MB"
+  },
+  "39": {
+    "town": "Boylston",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boylston_parcels.geojson",
+    "geojson_size": "0.54 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boylston_parcels.gpkg",
+    "gpkg_size": "1.97 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/boylston_parcels_map.geojson",
+    "map_size": "0.20 MB"
+  },
+  "40": {
+    "town": "Braintree",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/braintree_parcels.geojson",
+    "geojson_size": "3.02 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/braintree_parcels.gpkg",
+    "gpkg_size": "12.12 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/braintree_parcels_map.geojson",
+    "map_size": "1.24 MB"
+  },
+  "41": {
+    "town": "Brewster",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brewster_parcels.geojson",
+    "geojson_size": "2.99 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brewster_parcels.gpkg",
+    "gpkg_size": "10.30 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brewster_parcels_map.geojson",
+    "map_size": "1.63 MB"
+  },
+  "42": {
+    "town": "Bridgewater",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bridgewater_parcels.geojson",
+    "geojson_size": "2.70 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bridgewater_parcels.gpkg",
+    "gpkg_size": "8.98 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/bridgewater_parcels_map.geojson",
+    "map_size": "1.25 MB"
+  },
+  "43": {
+    "town": "Brimfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brimfield_parcels.geojson",
+    "geojson_size": "0.74 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brimfield_parcels.gpkg",
+    "gpkg_size": "2.54 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brimfield_parcels_map.geojson",
+    "map_size": "0.38 MB"
+  },
+  "44": {
+    "town": "Brockton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brockton_parcels.geojson",
+    "geojson_size": "5.88 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brockton_parcels.gpkg",
+    "gpkg_size": "21.77 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brockton_parcels_map.geojson",
+    "map_size": "1.96 MB"
+  },
+  "45": {
+    "town": "Brookfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brookfield_parcels.geojson",
+    "geojson_size": "0.48 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brookfield_parcels.gpkg",
+    "gpkg_size": "1.81 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brookfield_parcels_map.geojson",
+    "map_size": "0.23 MB"
+  },
+  "46": {
+    "town": "Brookline",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brookline_parcels.geojson",
+    "geojson_size": "2.60 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brookline_parcels.gpkg",
+    "gpkg_size": "9.23 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/brookline_parcels_map.geojson",
+    "map_size": "0.73 MB"
+  },
+  "47": {
+    "town": "Buckland",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/buckland_parcels.geojson",
+    "geojson_size": "0.40 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/buckland_parcels.gpkg",
+    "gpkg_size": "1.39 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/buckland_parcels_map.geojson",
+    "map_size": "0.21 MB"
+  },
+  "48": {
+    "town": "Burlington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/burlington_parcels.geojson",
+    "geojson_size": "1.96 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/burlington_parcels.gpkg",
+    "gpkg_size": "7.32 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/burlington_parcels_map.geojson",
+    "map_size": "0.72 MB"
+  },
+  "49": {
+    "town": "Cambridge",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cambridge_parcels.geojson",
+    "geojson_size": "3.92 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cambridge_parcels.gpkg",
+    "gpkg_size": "13.98 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cambridge_parcels_map.geojson",
+    "map_size": "0.89 MB"
+  },
+  "50": {
+    "town": "Canton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/canton_parcels.geojson",
+    "geojson_size": "1.74 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/canton_parcels.gpkg",
+    "gpkg_size": "6.40 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/canton_parcels_map.geojson",
+    "map_size": "0.58 MB"
+  },
+  "51": {
+    "town": "Carlisle",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/carlisle_parcels.geojson",
+    "geojson_size": "0.73 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/carlisle_parcels.gpkg",
+    "gpkg_size": "2.48 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/carlisle_parcels_map.geojson",
+    "map_size": "0.37 MB"
+  },
+  "52": {
+    "town": "Carver",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/carver_parcels.geojson",
+    "geojson_size": "1.34 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/carver_parcels.gpkg",
+    "gpkg_size": "4.88 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/carver_parcels_map.geojson",
+    "map_size": "0.62 MB"
+  },
+  "53": {
+    "town": "Charlemont",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/charlemont_parcels.geojson",
+    "geojson_size": "0.36 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/charlemont_parcels.gpkg",
+    "gpkg_size": "1.31 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/charlemont_parcels_map.geojson",
+    "map_size": "0.20 MB"
+  },
+  "54": {
+    "town": "Charlton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/charlton_parcels.geojson",
+    "geojson_size": "2.09 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/charlton_parcels.gpkg",
+    "gpkg_size": "7.69 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/charlton_parcels_map.geojson",
+    "map_size": "1.09 MB"
+  },
+  "55": {
+    "town": "Chatham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chatham_parcels.geojson",
+    "geojson_size": "2.20 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chatham_parcels.gpkg",
+    "gpkg_size": "7.31 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chatham_parcels_map.geojson",
+    "map_size": "0.81 MB"
+  },
+  "56": {
+    "town": "Chelmsford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chelmsford_parcels.geojson",
+    "geojson_size": "3.48 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chelmsford_parcels.gpkg",
+    "gpkg_size": "13.80 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chelmsford_parcels_map.geojson",
+    "map_size": "1.47 MB"
+  },
+  "57": {
+    "town": "Chelsea",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chelsea_parcels.geojson",
+    "geojson_size": "1.23 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chelsea_parcels.gpkg",
+    "gpkg_size": "4.34 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chelsea_parcels_map.geojson",
+    "map_size": "0.31 MB"
+  },
+  "58": {
+    "town": "Cheshire",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cheshire_parcels.geojson",
+    "geojson_size": "0.64 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cheshire_parcels.gpkg",
+    "gpkg_size": "2.13 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cheshire_parcels_map.geojson",
+    "map_size": "0.33 MB"
+  },
+  "59": {
+    "town": "Chester",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chester_parcels.geojson",
+    "geojson_size": "0.36 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chester_parcels.gpkg",
+    "gpkg_size": "1.47 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chester_parcels_map.geojson",
+    "map_size": "0.19 MB"
+  },
+  "60": {
+    "town": "Chesterfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chesterfield_parcels.geojson",
+    "geojson_size": "0.36 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chesterfield_parcels.gpkg",
+    "gpkg_size": "1.33 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chesterfield_parcels_map.geojson",
+    "map_size": "0.20 MB"
+  },
+  "61": {
+    "town": "Chicopee",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chicopee_parcels.geojson",
+    "geojson_size": "4.05 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chicopee_parcels.gpkg",
+    "gpkg_size": "14.15 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chicopee_parcels_map.geojson",
+    "map_size": "1.22 MB"
+  },
+  "62": {
+    "town": "Chilmark",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chilmark_parcels.geojson",
+    "geojson_size": "0.78 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chilmark_parcels.gpkg",
+    "gpkg_size": "2.65 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/chilmark_parcels_map.geojson",
+    "map_size": "0.39 MB"
+  },
+  "63": {
+    "town": "Clarksburg",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/clarksburg_parcels.geojson",
+    "geojson_size": "0.25 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/clarksburg_parcels.gpkg",
+    "gpkg_size": "1.08 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/clarksburg_parcels_map.geojson",
+    "map_size": "0.12 MB"
+  },
+  "64": {
+    "town": "Clinton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/clinton_parcels.geojson",
+    "geojson_size": "1.08 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/clinton_parcels.gpkg",
+    "gpkg_size": "3.81 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/clinton_parcels_map.geojson",
+    "map_size": "0.35 MB"
+  },
+  "65": {
+    "town": "Cohasset",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cohasset_parcels.geojson",
+    "geojson_size": "1.13 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cohasset_parcels.gpkg",
+    "gpkg_size": "4.46 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cohasset_parcels_map.geojson",
+    "map_size": "0.59 MB"
+  },
+  "66": {
+    "town": "Colrain",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/colrain_parcels.geojson",
+    "geojson_size": "0.55 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/colrain_parcels.gpkg",
+    "gpkg_size": "2.16 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/colrain_parcels_map.geojson",
+    "map_size": "0.33 MB"
+  },
+  "67": {
+    "town": "Concord",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/concord_parcels.geojson",
+    "geojson_size": "1.88 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/concord_parcels.gpkg",
+    "gpkg_size": "6.32 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/concord_parcels_map.geojson",
+    "map_size": "0.81 MB"
+  },
+  "68": {
+    "town": "Conway",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/conway_parcels.geojson",
+    "geojson_size": "0.43 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/conway_parcels.gpkg",
+    "gpkg_size": "1.64 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/conway_parcels_map.geojson",
+    "map_size": "0.23 MB"
+  },
+  "69": {
+    "town": "Cummington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cummington_parcels.geojson",
+    "geojson_size": "0.32 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cummington_parcels.gpkg",
+    "gpkg_size": "1.16 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/cummington_parcels_map.geojson",
+    "map_size": "0.18 MB"
+  },
+  "70": {
+    "town": "Dalton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dalton_parcels.geojson",
+    "geojson_size": "0.62 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dalton_parcels.gpkg",
+    "gpkg_size": "2.39 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dalton_parcels_map.geojson",
+    "map_size": "0.21 MB"
+  },
+  "71": {
+    "town": "Danvers",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/danvers_parcels.geojson",
+    "geojson_size": "2.37 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/danvers_parcels.gpkg",
+    "gpkg_size": "8.48 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/danvers_parcels_map.geojson",
+    "map_size": "0.98 MB"
+  },
+  "72": {
+    "town": "Dartmouth",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dartmouth_parcels.geojson",
+    "geojson_size": "4.06 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dartmouth_parcels.gpkg",
+    "gpkg_size": "14.50 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dartmouth_parcels_map.geojson",
+    "map_size": "1.80 MB"
+  },
+  "73": {
+    "town": "Dedham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dedham_parcels.geojson",
+    "geojson_size": "2.89 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dedham_parcels.gpkg",
+    "gpkg_size": "10.38 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dedham_parcels_map.geojson",
+    "map_size": "1.38 MB"
+  },
+  "74": {
+    "town": "Deerfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/deerfield_parcels.geojson",
+    "geojson_size": "0.80 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/deerfield_parcels.gpkg",
+    "gpkg_size": "3.17 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/deerfield_parcels_map.geojson",
+    "map_size": "0.36 MB"
+  },
+  "75": {
+    "town": "Dennis",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dennis_parcels.geojson",
+    "geojson_size": "3.69 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dennis_parcels.gpkg",
+    "gpkg_size": "13.88 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dennis_parcels_map.geojson",
+    "map_size": "1.27 MB"
+  },
+  "76": {
+    "town": "Dighton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dighton_parcels.geojson",
+    "geojson_size": "0.92 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dighton_parcels.gpkg",
+    "gpkg_size": "3.51 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dighton_parcels_map.geojson",
+    "map_size": "0.41 MB"
+  },
+  "77": {
+    "town": "Douglas",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/douglas_parcels.geojson",
+    "geojson_size": "1.29 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/douglas_parcels.gpkg",
+    "gpkg_size": "4.27 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/douglas_parcels_map.geojson",
+    "map_size": "0.58 MB"
+  },
+  "78": {
+    "town": "Dover",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dover_parcels.geojson",
+    "geojson_size": "1.02 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dover_parcels.gpkg",
+    "gpkg_size": "3.46 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dover_parcels_map.geojson",
+    "map_size": "0.59 MB"
+  },
+  "79": {
+    "town": "Dracut",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dracut_parcels.geojson",
+    "geojson_size": "2.70 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dracut_parcels.gpkg",
+    "gpkg_size": "9.36 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dracut_parcels_map.geojson",
+    "map_size": "0.95 MB"
+  },
+  "80": {
+    "town": "Dudley",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dudley_parcels.geojson",
+    "geojson_size": "1.15 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dudley_parcels.gpkg",
+    "gpkg_size": "4.70 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dudley_parcels_map.geojson",
+    "map_size": "0.44 MB"
+  },
+  "81": {
+    "town": "Dunstable",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dunstable_parcels.geojson",
+    "geojson_size": "0.39 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dunstable_parcels.gpkg",
+    "gpkg_size": "1.48 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/dunstable_parcels_map.geojson",
+    "map_size": "0.17 MB"
+  },
+  "82": {
+    "town": "Duxbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/duxbury_parcels.geojson",
+    "geojson_size": "2.57 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/duxbury_parcels.gpkg",
+    "gpkg_size": "10.04 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/duxbury_parcels_map.geojson",
+    "map_size": "1.46 MB"
+  },
+  "83": {
+    "town": "East Bridgewater",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/east_bridgewater_parcels.geojson",
+    "geojson_size": "2.01 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/east_bridgewater_parcels.gpkg",
+    "gpkg_size": "7.55 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/east_bridgewater_parcels_map.geojson",
+    "map_size": "1.13 MB"
+  },
+  "84": {
+    "town": "East Brookfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/east_brookfield_parcels.geojson",
+    "geojson_size": "0.34 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/east_brookfield_parcels.gpkg",
+    "gpkg_size": "1.40 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/east_brookfield_parcels_map.geojson",
+    "map_size": "0.14 MB"
+  },
+  "85": {
+    "town": "East Longmeadow",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/east_longmeadow_parcels.geojson",
+    "geojson_size": "1.68 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/east_longmeadow_parcels.gpkg",
+    "gpkg_size": "6.61 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/east_longmeadow_parcels_map.geojson",
+    "map_size": "0.69 MB"
+  },
+  "86": {
+    "town": "Eastham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/eastham_parcels.geojson",
+    "geojson_size": "1.95 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/eastham_parcels.gpkg",
+    "gpkg_size": "6.94 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/eastham_parcels_map.geojson",
+    "map_size": "0.87 MB"
+  },
+  "87": {
+    "town": "Easthampton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/easthampton_parcels.geojson",
+    "geojson_size": "1.91 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/easthampton_parcels.gpkg",
+    "gpkg_size": "6.26 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/easthampton_parcels_map.geojson",
+    "map_size": "0.88 MB"
+  },
+  "88": {
+    "town": "Easton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/easton_parcels.geojson",
+    "geojson_size": "2.53 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/easton_parcels.gpkg",
+    "gpkg_size": "9.14 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/easton_parcels_map.geojson",
+    "map_size": "1.14 MB"
+  },
+  "89": {
+    "town": "Edgartown",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/edgartown_parcels.geojson",
+    "geojson_size": "2.40 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/edgartown_parcels.gpkg",
+    "gpkg_size": "8.20 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/edgartown_parcels_map.geojson",
+    "map_size": "1.25 MB"
+  },
+  "90": {
+    "town": "Egremont",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/egremont_parcels.geojson",
+    "geojson_size": "0.32 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/egremont_parcels.gpkg",
+    "gpkg_size": "1.21 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/egremont_parcels_map.geojson",
+    "map_size": "0.12 MB"
+  },
+  "91": {
+    "town": "Erving",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/erving_parcels.geojson",
+    "geojson_size": "0.27 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/erving_parcels.gpkg",
+    "gpkg_size": "0.97 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/erving_parcels_map.geojson",
+    "map_size": "0.12 MB"
+  },
+  "92": {
+    "town": "Essex",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/essex_parcels.geojson",
+    "geojson_size": "0.84 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/essex_parcels.gpkg",
+    "gpkg_size": "2.81 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/essex_parcels_map.geojson",
+    "map_size": "0.49 MB"
+  },
+  "93": {
+    "town": "Everett",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/everett_parcels.geojson",
+    "geojson_size": "1.67 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/everett_parcels.gpkg",
+    "gpkg_size": "6.71 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/everett_parcels_map.geojson",
+    "map_size": "0.49 MB"
+  },
+  "94": {
+    "town": "Fairhaven",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/fairhaven_parcels.geojson",
+    "geojson_size": "1.83 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/fairhaven_parcels.gpkg",
+    "gpkg_size": "6.73 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/fairhaven_parcels_map.geojson",
+    "map_size": "0.63 MB"
+  },
+  "95": {
+    "town": "Fall River",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/fall_river_parcels.geojson",
+    "geojson_size": "4.81 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/fall_river_parcels.gpkg",
+    "gpkg_size": "16.17 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/fall_river_parcels_map.geojson",
+    "map_size": "1.31 MB"
+  },
+  "96": {
+    "town": "Falmouth",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/falmouth_parcels.geojson",
+    "geojson_size": "5.86 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/falmouth_parcels.gpkg",
+    "gpkg_size": "22.09 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/falmouth_parcels_map.geojson",
+    "map_size": "2.22 MB"
+  },
+  "97": {
+    "town": "Fitchburg",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/fitchburg_parcels.geojson",
+    "geojson_size": "2.92 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/fitchburg_parcels.gpkg",
+    "gpkg_size": "11.03 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/fitchburg_parcels_map.geojson",
+    "map_size": "1.00 MB"
+  },
+  "98": {
+    "town": "Florida",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/florida_parcels.geojson",
+    "geojson_size": "0.27 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/florida_parcels.gpkg",
+    "gpkg_size": "1.05 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/florida_parcels_map.geojson",
+    "map_size": "0.17 MB"
+  },
+  "99": {
+    "town": "Foxborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/foxborough_parcels.geojson",
+    "geojson_size": "1.78 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/foxborough_parcels.gpkg",
+    "gpkg_size": "7.03 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/foxborough_parcels_map.geojson",
+    "map_size": "0.79 MB"
+  },
+  "100": {
+    "town": "Framingham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/framingham_parcels.geojson",
+    "geojson_size": "4.69 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/framingham_parcels.gpkg",
+    "gpkg_size": "18.60 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/framingham_parcels_map.geojson",
+    "map_size": "2.22 MB"
+  },
+  "101": {
+    "town": "Franklin",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/franklin_parcels.geojson",
+    "geojson_size": "3.29 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/franklin_parcels.gpkg",
+    "gpkg_size": "11.01 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/franklin_parcels_map.geojson",
+    "map_size": "1.51 MB"
+  },
+  "102": {
+    "town": "Freetown",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/freetown_parcels.geojson",
+    "geojson_size": "1.24 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/freetown_parcels.gpkg",
+    "gpkg_size": "4.75 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/freetown_parcels_map.geojson",
+    "map_size": "0.60 MB"
+  },
+  "103": {
+    "town": "Gardner",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gardner_parcels.geojson",
+    "geojson_size": "1.93 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gardner_parcels.gpkg",
+    "gpkg_size": "6.55 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gardner_parcels_map.geojson",
+    "map_size": "0.80 MB"
+  },
+  "104": {
+    "town": "Aquinnah",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/aquinnah_parcels.geojson",
+    "geojson_size": "0.23 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/aquinnah_parcels.gpkg",
+    "gpkg_size": "0.98 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/aquinnah_parcels_map.geojson",
+    "map_size": "0.10 MB"
+  },
+  "105": {
+    "town": "Georgetown",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/georgetown_parcels.geojson",
+    "geojson_size": "0.84 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/georgetown_parcels.gpkg",
+    "gpkg_size": "3.11 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/georgetown_parcels_map.geojson",
+    "map_size": "0.35 MB"
+  },
+  "106": {
+    "town": "Gill",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gill_parcels.geojson",
+    "geojson_size": "0.41 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gill_parcels.gpkg",
+    "gpkg_size": "1.46 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gill_parcels_map.geojson",
+    "map_size": "0.27 MB"
+  },
+  "107": {
+    "town": "Gloucester",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gloucester_parcels.geojson",
+    "geojson_size": "5.00 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gloucester_parcels.gpkg",
+    "gpkg_size": "18.91 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gloucester_parcels_map.geojson",
+    "map_size": "2.79 MB"
+  },
+  "108": {
+    "town": "Goshen",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/goshen_parcels.geojson",
+    "geojson_size": "0.29 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/goshen_parcels.gpkg",
+    "gpkg_size": "1.18 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/goshen_parcels_map.geojson",
+    "map_size": "0.14 MB"
+  },
+  "109": {
+    "town": "Gosnold",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gosnold_parcels.geojson",
+    "geojson_size": "0.11 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gosnold_parcels.gpkg",
+    "gpkg_size": "0.43 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/gosnold_parcels_map.geojson",
+    "map_size": "0.06 MB"
+  },
+  "110": {
+    "town": "Grafton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/grafton_parcels.geojson",
+    "geojson_size": "1.84 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/grafton_parcels.gpkg",
+    "gpkg_size": "6.96 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/grafton_parcels_map.geojson",
+    "map_size": "0.76 MB"
+  },
+  "111": {
+    "town": "Granby",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/granby_parcels.geojson",
+    "geojson_size": "1.01 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/granby_parcels.gpkg",
+    "gpkg_size": "3.48 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/granby_parcels_map.geojson",
+    "map_size": "0.48 MB"
+  },
+  "112": {
+    "town": "Granville",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/granville_parcels.geojson",
+    "geojson_size": "0.33 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/granville_parcels.gpkg",
+    "gpkg_size": "1.23 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/granville_parcels_map.geojson",
+    "map_size": "0.18 MB"
+  },
+  "113": {
+    "town": "Great Barrington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/great_barrington_parcels.geojson",
+    "geojson_size": "1.14 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/great_barrington_parcels.gpkg",
+    "gpkg_size": "3.77 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/great_barrington_parcels_map.geojson",
+    "map_size": "0.43 MB"
+  },
+  "114": {
+    "town": "Greenfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/greenfield_parcels.geojson",
+    "geojson_size": "1.80 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/greenfield_parcels.gpkg",
+    "gpkg_size": "5.81 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/greenfield_parcels_map.geojson",
+    "map_size": "0.65 MB"
+  },
+  "115": {
+    "town": "Groton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/groton_parcels.geojson",
+    "geojson_size": "2.30 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/groton_parcels.gpkg",
+    "gpkg_size": "8.01 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/groton_parcels_map.geojson",
+    "map_size": "1.48 MB"
+  },
+  "116": {
+    "town": "Groveland",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/groveland_parcels.geojson",
+    "geojson_size": "0.61 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/groveland_parcels.gpkg",
+    "gpkg_size": "2.33 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/groveland_parcels_map.geojson",
+    "map_size": "0.22 MB"
+  },
+  "117": {
+    "town": "Hadley",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hadley_parcels.geojson",
+    "geojson_size": "0.92 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hadley_parcels.gpkg",
+    "gpkg_size": "3.09 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hadley_parcels_map.geojson",
+    "map_size": "0.41 MB"
+  },
+  "118": {
+    "town": "Halifax",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/halifax_parcels.geojson",
+    "geojson_size": "0.88 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/halifax_parcels.gpkg",
+    "gpkg_size": "3.37 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/halifax_parcels_map.geojson",
+    "map_size": "0.41 MB"
+  },
+  "119": {
+    "town": "Hamilton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hamilton_parcels.geojson",
+    "geojson_size": "0.83 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hamilton_parcels.gpkg",
+    "gpkg_size": "2.81 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hamilton_parcels_map.geojson",
+    "map_size": "0.37 MB"
+  },
+  "120": {
+    "town": "Hampden",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hampden_parcels.geojson",
+    "geojson_size": "0.72 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hampden_parcels.gpkg",
+    "gpkg_size": "2.50 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hampden_parcels_map.geojson",
+    "map_size": "0.34 MB"
+  },
+  "121": {
+    "town": "Hancock",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hancock_parcels.geojson",
+    "geojson_size": "0.19 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hancock_parcels.gpkg",
+    "gpkg_size": "0.77 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hancock_parcels_map.geojson",
+    "map_size": "0.07 MB"
+  },
+  "122": {
+    "town": "Hanover",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hanover_parcels.geojson",
+    "geojson_size": "1.62 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hanover_parcels.gpkg",
+    "gpkg_size": "6.13 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hanover_parcels_map.geojson",
+    "map_size": "0.75 MB"
+  },
+  "123": {
+    "town": "Hanson",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hanson_parcels.geojson",
+    "geojson_size": "1.09 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hanson_parcels.gpkg",
+    "gpkg_size": "3.95 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hanson_parcels_map.geojson",
+    "map_size": "0.43 MB"
+  },
+  "124": {
+    "town": "Hardwick",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hardwick_parcels.geojson",
+    "geojson_size": "0.47 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hardwick_parcels.gpkg",
+    "gpkg_size": "1.75 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hardwick_parcels_map.geojson",
+    "map_size": "0.22 MB"
+  },
+  "125": {
+    "town": "Harvard",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/harvard_parcels.geojson",
+    "geojson_size": "0.82 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/harvard_parcels.gpkg",
+    "gpkg_size": "2.74 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/harvard_parcels_map.geojson",
+    "map_size": "0.38 MB"
+  },
+  "126": {
+    "town": "Harwich",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/harwich_parcels.geojson",
+    "geojson_size": "3.15 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/harwich_parcels.gpkg",
+    "gpkg_size": "10.98 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/harwich_parcels_map.geojson",
+    "map_size": "1.28 MB"
+  },
+  "127": {
+    "town": "Hatfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hatfield_parcels.geojson",
+    "geojson_size": "0.62 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hatfield_parcels.gpkg",
+    "gpkg_size": "2.15 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hatfield_parcels_map.geojson",
+    "map_size": "0.28 MB"
+  },
+  "128": {
+    "town": "Haverhill",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/haverhill_parcels.geojson",
+    "geojson_size": "4.45 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/haverhill_parcels.gpkg",
+    "gpkg_size": "17.56 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/haverhill_parcels_map.geojson",
+    "map_size": "1.69 MB"
+  },
+  "129": {
+    "town": "Hawley",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hawley_parcels.geojson",
+    "geojson_size": "0.18 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hawley_parcels.gpkg",
+    "gpkg_size": "0.69 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hawley_parcels_map.geojson",
+    "map_size": "0.12 MB"
+  },
+  "130": {
+    "town": "Heath",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/heath_parcels.geojson",
+    "geojson_size": "0.39 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/heath_parcels.gpkg",
+    "gpkg_size": "1.41 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/heath_parcels_map.geojson",
+    "map_size": "0.21 MB"
+  },
+  "131": {
+    "town": "Hingham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hingham_parcels.geojson",
+    "geojson_size": "2.74 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hingham_parcels.gpkg",
+    "gpkg_size": "11.67 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hingham_parcels_map.geojson",
+    "map_size": "1.43 MB"
+  },
+  "132": {
+    "town": "Hinsdale",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hinsdale_parcels.geojson",
+    "geojson_size": "0.47 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hinsdale_parcels.gpkg",
+    "gpkg_size": "1.66 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hinsdale_parcels_map.geojson",
+    "map_size": "0.22 MB"
+  },
+  "133": {
+    "town": "Holbrook",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holbrook_parcels.geojson",
+    "geojson_size": "1.21 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holbrook_parcels.gpkg",
+    "gpkg_size": "5.07 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holbrook_parcels_map.geojson",
+    "map_size": "0.49 MB"
+  },
+  "134": {
+    "town": "Holden",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holden_parcels.geojson",
+    "geojson_size": "2.55 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holden_parcels.gpkg",
+    "gpkg_size": "9.79 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holden_parcels_map.geojson",
+    "map_size": "1.26 MB"
+  },
+  "135": {
+    "town": "Holland",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holland_parcels.geojson",
+    "geojson_size": "0.66 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holland_parcels.gpkg",
+    "gpkg_size": "2.32 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holland_parcels_map.geojson",
+    "map_size": "0.30 MB"
+  },
+  "136": {
+    "town": "Holliston",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holliston_parcels.geojson",
+    "geojson_size": "1.56 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holliston_parcels.gpkg",
+    "gpkg_size": "6.32 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holliston_parcels_map.geojson",
+    "map_size": "0.81 MB"
+  },
+  "137": {
+    "town": "Holyoke",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holyoke_parcels.geojson",
+    "geojson_size": "2.25 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holyoke_parcels.gpkg",
+    "gpkg_size": "7.83 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/holyoke_parcels_map.geojson",
+    "map_size": "0.64 MB"
+  },
+  "138": {
+    "town": "Hopedale",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hopedale_parcels.geojson",
+    "geojson_size": "0.68 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hopedale_parcels.gpkg",
+    "gpkg_size": "2.65 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hopedale_parcels_map.geojson",
+    "map_size": "0.31 MB"
+  },
+  "139": {
+    "town": "Hopkinton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hopkinton_parcels.geojson",
+    "geojson_size": "1.81 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hopkinton_parcels.gpkg",
+    "gpkg_size": "7.64 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hopkinton_parcels_map.geojson",
+    "map_size": "0.81 MB"
+  },
+  "140": {
+    "town": "Hubbardston",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hubbardston_parcels.geojson",
+    "geojson_size": "0.74 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hubbardston_parcels.gpkg",
+    "gpkg_size": "2.83 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hubbardston_parcels_map.geojson",
+    "map_size": "0.38 MB"
+  },
+  "141": {
+    "town": "Hudson",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hudson_parcels.geojson",
+    "geojson_size": "2.12 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hudson_parcels.gpkg",
+    "gpkg_size": "8.40 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hudson_parcels_map.geojson",
+    "map_size": "1.06 MB"
+  },
+  "142": {
+    "town": "Hull",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hull_parcels.geojson",
+    "geojson_size": "1.12 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hull_parcels.gpkg",
+    "gpkg_size": "4.27 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/hull_parcels_map.geojson",
+    "map_size": "0.36 MB"
+  },
+  "143": {
+    "town": "Huntington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/huntington_parcels.geojson",
+    "geojson_size": "0.36 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/huntington_parcels.gpkg",
+    "gpkg_size": "1.46 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/huntington_parcels_map.geojson",
+    "map_size": "0.16 MB"
+  },
+  "144": {
+    "town": "Ipswich",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ipswich_parcels.geojson",
+    "geojson_size": "2.59 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ipswich_parcels.gpkg",
+    "gpkg_size": "9.00 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ipswich_parcels_map.geojson",
+    "map_size": "1.66 MB"
+  },
+  "145": {
+    "town": "Kingston",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/kingston_parcels.geojson",
+    "geojson_size": "1.76 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/kingston_parcels.gpkg",
+    "gpkg_size": "5.86 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/kingston_parcels_map.geojson",
+    "map_size": "0.82 MB"
+  },
+  "146": {
+    "town": "Lakeville",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lakeville_parcels.geojson",
+    "geojson_size": "1.74 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lakeville_parcels.gpkg",
+    "gpkg_size": "5.61 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lakeville_parcels_map.geojson",
+    "map_size": "0.86 MB"
+  },
+  "147": {
+    "town": "Lancaster",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lancaster_parcels.geojson",
+    "geojson_size": "0.80 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lancaster_parcels.gpkg",
+    "gpkg_size": "3.14 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lancaster_parcels_map.geojson",
+    "map_size": "0.34 MB"
+  },
+  "148": {
+    "town": "Lanesborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lanesborough_parcels.geojson",
+    "geojson_size": "0.59 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lanesborough_parcels.gpkg",
+    "gpkg_size": "2.02 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lanesborough_parcels_map.geojson",
+    "map_size": "0.26 MB"
+  },
+  "149": {
+    "town": "Lawrence",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lawrence_parcels.geojson",
+    "geojson_size": "2.76 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lawrence_parcels.gpkg",
+    "gpkg_size": "10.04 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lawrence_parcels_map.geojson",
+    "map_size": "0.70 MB"
+  },
+  "150": {
+    "town": "Lee",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lee_parcels.geojson",
+    "geojson_size": "0.90 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lee_parcels.gpkg",
+    "gpkg_size": "2.96 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lee_parcels_map.geojson",
+    "map_size": "0.41 MB"
+  },
+  "151": {
+    "town": "Leicester",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leicester_parcels.geojson",
+    "geojson_size": "1.37 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leicester_parcels.gpkg",
+    "gpkg_size": "5.57 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leicester_parcels_map.geojson",
+    "map_size": "0.65 MB"
+  },
+  "152": {
+    "town": "Lenox",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lenox_parcels.geojson",
+    "geojson_size": "0.72 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lenox_parcels.gpkg",
+    "gpkg_size": "2.35 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lenox_parcels_map.geojson",
+    "map_size": "0.29 MB"
+  },
+  "153": {
+    "town": "Leominster",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leominster_parcels.geojson",
+    "geojson_size": "2.93 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leominster_parcels.gpkg",
+    "gpkg_size": "10.81 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leominster_parcels_map.geojson",
+    "map_size": "0.97 MB"
+  },
+  "154": {
+    "town": "Leverett",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leverett_parcels.geojson",
+    "geojson_size": "0.37 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leverett_parcels.gpkg",
+    "gpkg_size": "1.41 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leverett_parcels_map.geojson",
+    "map_size": "0.19 MB"
+  },
+  "155": {
+    "town": "Lexington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lexington_parcels.geojson",
+    "geojson_size": "2.47 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lexington_parcels.gpkg",
+    "gpkg_size": "9.46 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lexington_parcels_map.geojson",
+    "map_size": "0.77 MB"
+  },
+  "156": {
+    "town": "Leyden",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leyden_parcels.geojson",
+    "geojson_size": "0.20 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leyden_parcels.gpkg",
+    "gpkg_size": "0.84 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/leyden_parcels_map.geojson",
+    "map_size": "0.11 MB"
+  },
+  "157": {
+    "town": "Lincoln",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lincoln_parcels.geojson",
+    "geojson_size": "0.69 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lincoln_parcels.gpkg",
+    "gpkg_size": "2.78 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lincoln_parcels_map.geojson",
+    "map_size": "0.34 MB"
+  },
+  "158": {
+    "town": "Littleton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/littleton_parcels.geojson",
+    "geojson_size": "1.36 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/littleton_parcels.gpkg",
+    "gpkg_size": "4.62 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/littleton_parcels_map.geojson",
+    "map_size": "0.65 MB"
+  },
+  "159": {
+    "town": "Longmeadow",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/longmeadow_parcels.geojson",
+    "geojson_size": "1.40 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/longmeadow_parcels.gpkg",
+    "gpkg_size": "5.13 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/longmeadow_parcels_map.geojson",
+    "map_size": "0.47 MB"
+  },
+  "160": {
+    "town": "Lowell",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lowell_parcels.geojson",
+    "geojson_size": "5.69 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lowell_parcels.gpkg",
+    "gpkg_size": "19.49 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lowell_parcels_map.geojson",
+    "map_size": "1.64 MB"
+  },
+  "161": {
+    "town": "Ludlow",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ludlow_parcels.geojson",
+    "geojson_size": "2.09 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ludlow_parcels.gpkg",
+    "gpkg_size": "7.57 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ludlow_parcels_map.geojson",
+    "map_size": "0.71 MB"
+  },
+  "162": {
+    "town": "Lunenburg",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lunenburg_parcels.geojson",
+    "geojson_size": "1.56 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lunenburg_parcels.gpkg",
+    "gpkg_size": "5.30 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lunenburg_parcels_map.geojson",
+    "map_size": "0.71 MB"
+  },
+  "163": {
+    "town": "Lynn",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lynn_parcels.geojson",
+    "geojson_size": "4.66 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lynn_parcels.gpkg",
+    "gpkg_size": "16.24 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lynn_parcels_map.geojson",
+    "map_size": "1.27 MB"
+  },
+  "164": {
+    "town": "Lynnfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lynnfield_parcels.geojson",
+    "geojson_size": "1.24 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lynnfield_parcels.gpkg",
+    "gpkg_size": "4.98 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/lynnfield_parcels_map.geojson",
+    "map_size": "0.56 MB"
+  },
+  "165": {
+    "town": "Malden",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/malden_parcels.geojson",
+    "geojson_size": "2.84 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/malden_parcels.gpkg",
+    "gpkg_size": "10.21 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/malden_parcels_map.geojson",
+    "map_size": "0.79 MB"
+  },
+  "166": {
+    "town": "Manchester-by-the-Sea",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/manchester_by_the_sea_parcels.geojson",
+    "geojson_size": "0.88 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/manchester_by_the_sea_parcels.gpkg",
+    "gpkg_size": "3.34 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/manchester_by_the_sea_parcels_map.geojson",
+    "map_size": "0.47 MB"
+  },
+  "167": {
+    "town": "Mansfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mansfield_parcels.geojson",
+    "geojson_size": "2.07 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mansfield_parcels.gpkg",
+    "gpkg_size": "7.61 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mansfield_parcels_map.geojson",
+    "map_size": "0.89 MB"
+  },
+  "168": {
+    "town": "Marblehead",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marblehead_parcels.geojson",
+    "geojson_size": "2.40 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marblehead_parcels.gpkg",
+    "gpkg_size": "9.16 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marblehead_parcels_map.geojson",
+    "map_size": "1.02 MB"
+  },
+  "169": {
+    "town": "Marion",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marion_parcels.geojson",
+    "geojson_size": "0.86 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marion_parcels.gpkg",
+    "gpkg_size": "3.13 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marion_parcels_map.geojson",
+    "map_size": "0.31 MB"
+  },
+  "170": {
+    "town": "Marlborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marlborough_parcels.geojson",
+    "geojson_size": "2.95 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marlborough_parcels.gpkg",
+    "gpkg_size": "10.46 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marlborough_parcels_map.geojson",
+    "map_size": "1.12 MB"
+  },
+  "171": {
+    "town": "Marshfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marshfield_parcels.geojson",
+    "geojson_size": "2.71 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marshfield_parcels.gpkg",
+    "gpkg_size": "10.47 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/marshfield_parcels_map.geojson",
+    "map_size": "0.98 MB"
+  },
+  "172": {
+    "town": "Mashpee",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mashpee_parcels.geojson",
+    "geojson_size": "2.45 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mashpee_parcels.gpkg",
+    "gpkg_size": "8.50 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mashpee_parcels_map.geojson",
+    "map_size": "0.81 MB"
+  },
+  "173": {
+    "town": "Mattapoisett",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mattapoisett_parcels.geojson",
+    "geojson_size": "1.28 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mattapoisett_parcels.gpkg",
+    "gpkg_size": "4.43 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mattapoisett_parcels_map.geojson",
+    "map_size": "0.53 MB"
+  },
+  "174": {
+    "town": "Maynard",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/maynard_parcels.geojson",
+    "geojson_size": "0.83 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/maynard_parcels.gpkg",
+    "gpkg_size": "3.25 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/maynard_parcels_map.geojson",
+    "map_size": "0.28 MB"
+  },
+  "175": {
+    "town": "Medfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/medfield_parcels.geojson",
+    "geojson_size": "1.07 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/medfield_parcels.gpkg",
+    "gpkg_size": "4.09 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/medfield_parcels_map.geojson",
+    "map_size": "0.42 MB"
+  },
+  "176": {
+    "town": "Medford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/medford_parcels.geojson",
+    "geojson_size": "3.54 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/medford_parcels.gpkg",
+    "gpkg_size": "13.45 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/medford_parcels_map.geojson",
+    "map_size": "1.09 MB"
+  },
+  "177": {
+    "town": "Medway",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/medway_parcels.geojson",
+    "geojson_size": "1.29 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/medway_parcels.gpkg",
+    "gpkg_size": "4.75 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/medway_parcels_map.geojson",
+    "map_size": "0.53 MB"
+  },
+  "178": {
+    "town": "Melrose",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/melrose_parcels.geojson",
+    "geojson_size": "1.94 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/melrose_parcels.gpkg",
+    "gpkg_size": "6.72 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/melrose_parcels_map.geojson",
+    "map_size": "0.53 MB"
+  },
+  "179": {
+    "town": "Mendon",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mendon_parcels.geojson",
+    "geojson_size": "0.83 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mendon_parcels.gpkg",
+    "gpkg_size": "3.14 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mendon_parcels_map.geojson",
+    "map_size": "0.39 MB"
+  },
+  "180": {
+    "town": "Merrimac",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/merrimac_parcels.geojson",
+    "geojson_size": "0.62 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/merrimac_parcels.gpkg",
+    "gpkg_size": "2.30 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/merrimac_parcels_map.geojson",
+    "map_size": "0.24 MB"
+  },
+  "181": {
+    "town": "Methuen",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/methuen_parcels.geojson",
+    "geojson_size": "4.48 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/methuen_parcels.gpkg",
+    "gpkg_size": "16.75 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/methuen_parcels_map.geojson",
+    "map_size": "1.81 MB"
+  },
+  "182": {
+    "town": "Middleborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/middleborough_parcels.geojson",
+    "geojson_size": "2.68 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/middleborough_parcels.gpkg",
+    "gpkg_size": "9.44 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/middleborough_parcels_map.geojson",
+    "map_size": "1.10 MB"
+  },
+  "183": {
+    "town": "Middlefield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/middlefield_parcels.geojson",
+    "geojson_size": "0.19 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/middlefield_parcels.gpkg",
+    "gpkg_size": "0.84 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/middlefield_parcels_map.geojson",
+    "map_size": "0.11 MB"
+  },
+  "184": {
+    "town": "Middleton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/middleton_parcels.geojson",
+    "geojson_size": "0.90 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/middleton_parcels.gpkg",
+    "gpkg_size": "3.49 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/middleton_parcels_map.geojson",
+    "map_size": "0.40 MB"
+  },
+  "185": {
+    "town": "Milford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/milford_parcels.geojson",
+    "geojson_size": "2.37 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/milford_parcels.gpkg",
+    "gpkg_size": "8.45 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/milford_parcels_map.geojson",
+    "map_size": "0.84 MB"
+  },
+  "186": {
+    "town": "Millbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/millbury_parcels.geojson",
+    "geojson_size": "1.60 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/millbury_parcels.gpkg",
+    "gpkg_size": "5.88 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/millbury_parcels_map.geojson",
+    "map_size": "0.74 MB"
+  },
+  "187": {
+    "town": "Millis",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/millis_parcels.geojson",
+    "geojson_size": "1.10 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/millis_parcels.gpkg",
+    "gpkg_size": "3.71 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/millis_parcels_map.geojson",
+    "map_size": "0.51 MB"
+  },
+  "188": {
+    "town": "Millville",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/millville_parcels.geojson",
+    "geojson_size": "0.41 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/millville_parcels.gpkg",
+    "gpkg_size": "1.65 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/millville_parcels_map.geojson",
+    "map_size": "0.21 MB"
+  },
+  "189": {
+    "town": "Milton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/milton_parcels.geojson",
+    "geojson_size": "2.11 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/milton_parcels.gpkg",
+    "gpkg_size": "7.95 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/milton_parcels_map.geojson",
+    "map_size": "0.72 MB"
+  },
+  "190": {
+    "town": "Monroe",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/monroe_parcels.geojson",
+    "geojson_size": "0.06 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/monroe_parcels.gpkg",
+    "gpkg_size": "0.33 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/monroe_parcels_map.geojson",
+    "map_size": "0.03 MB"
+  },
+  "191": {
+    "town": "Monson",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/monson_parcels.geojson",
+    "geojson_size": "1.04 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/monson_parcels.gpkg",
+    "gpkg_size": "3.72 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/monson_parcels_map.geojson",
+    "map_size": "0.40 MB"
+  },
+  "192": {
+    "town": "Montague",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/montague_parcels.geojson",
+    "geojson_size": "1.02 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/montague_parcels.gpkg",
+    "gpkg_size": "3.85 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/montague_parcels_map.geojson",
+    "map_size": "0.38 MB"
+  },
+  "193": {
+    "town": "Monterey",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/monterey_parcels.geojson",
+    "geojson_size": "0.41 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/monterey_parcels.gpkg",
+    "gpkg_size": "1.43 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/monterey_parcels_map.geojson",
+    "map_size": "0.20 MB"
+  },
+  "194": {
+    "town": "Montgomery",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/montgomery_parcels.geojson",
+    "geojson_size": "0.16 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/montgomery_parcels.gpkg",
+    "gpkg_size": "0.65 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/montgomery_parcels_map.geojson",
+    "map_size": "0.08 MB"
+  },
+  "195": {
+    "town": "Mount Washington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mount_washington_parcels.geojson",
+    "geojson_size": "0.08 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mount_washington_parcels.gpkg",
+    "gpkg_size": "0.38 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/mount_washington_parcels_map.geojson",
+    "map_size": "0.04 MB"
+  },
+  "196": {
+    "town": "Nahant",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/nahant_parcels.geojson",
+    "geojson_size": "0.41 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/nahant_parcels.gpkg",
+    "gpkg_size": "1.46 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/nahant_parcels_map.geojson",
+    "map_size": "0.17 MB"
+  },
+  "197": {
+    "town": "Nantucket",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/nantucket_parcels.geojson",
+    "geojson_size": "3.55 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/nantucket_parcels.gpkg",
+    "gpkg_size": "12.49 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/nantucket_parcels_map.geojson",
+    "map_size": "1.22 MB"
+  },
+  "198": {
+    "town": "Natick",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/natick_parcels.geojson",
+    "geojson_size": "3.28 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/natick_parcels.gpkg",
+    "gpkg_size": "12.12 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/natick_parcels_map.geojson",
+    "map_size": "1.46 MB"
+  },
+  "199": {
+    "town": "Needham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/needham_parcels.geojson",
+    "geojson_size": "2.99 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/needham_parcels.gpkg",
+    "gpkg_size": "11.32 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/needham_parcels_map.geojson",
+    "map_size": "1.35 MB"
+  },
+  "200": {
+    "town": "New Ashford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_ashford_parcels.geojson",
+    "geojson_size": "0.09 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_ashford_parcels.gpkg",
+    "gpkg_size": "0.38 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_ashford_parcels_map.geojson",
+    "map_size": "0.05 MB"
+  },
+  "201": {
+    "town": "New Bedford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_bedford_parcels.geojson",
+    "geojson_size": "5.95 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_bedford_parcels.gpkg",
+    "gpkg_size": "20.68 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_bedford_parcels_map.geojson",
+    "map_size": "1.70 MB"
+  },
+  "202": {
+    "town": "New Braintree",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_braintree_parcels.geojson",
+    "geojson_size": "0.26 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_braintree_parcels.gpkg",
+    "gpkg_size": "1.12 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_braintree_parcels_map.geojson",
+    "map_size": "0.15 MB"
+  },
+  "203": {
+    "town": "New Marlborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_marlborough_parcels.geojson",
+    "geojson_size": "0.62 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_marlborough_parcels.gpkg",
+    "gpkg_size": "2.47 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_marlborough_parcels_map.geojson",
+    "map_size": "0.35 MB"
+  },
+  "204": {
+    "town": "New Salem",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_salem_parcels.geojson",
+    "geojson_size": "0.32 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_salem_parcels.gpkg",
+    "gpkg_size": "1.26 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/new_salem_parcels_map.geojson",
+    "map_size": "0.20 MB"
+  },
+  "205": {
+    "town": "Newbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/newbury_parcels.geojson",
+    "geojson_size": "0.96 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/newbury_parcels.gpkg",
+    "gpkg_size": "3.54 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/newbury_parcels_map.geojson",
+    "map_size": "0.41 MB"
+  },
+  "206": {
+    "town": "Newburyport",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/newburyport_parcels.geojson",
+    "geojson_size": "2.00 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/newburyport_parcels.gpkg",
+    "gpkg_size": "7.05 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/newburyport_parcels_map.geojson",
+    "map_size": "0.71 MB"
+  },
+  "207": {
+    "town": "Newton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/newton_parcels.geojson",
+    "geojson_size": "7.59 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/newton_parcels.gpkg",
+    "gpkg_size": "24.93 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/newton_parcels_map.geojson",
+    "map_size": "3.26 MB"
+  },
+  "208": {
+    "town": "Norfolk",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norfolk_parcels.geojson",
+    "geojson_size": "1.21 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norfolk_parcels.gpkg",
+    "gpkg_size": "3.95 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norfolk_parcels_map.geojson",
+    "map_size": "0.51 MB"
+  },
+  "209": {
+    "town": "North Adams",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_adams_parcels.geojson",
+    "geojson_size": "1.12 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_adams_parcels.gpkg",
+    "gpkg_size": "4.25 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_adams_parcels_map.geojson",
+    "map_size": "0.36 MB"
+  },
+  "210": {
+    "town": "North Andover",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_andover_parcels.geojson",
+    "geojson_size": "1.94 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_andover_parcels.gpkg",
+    "gpkg_size": "8.17 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_andover_parcels_map.geojson",
+    "map_size": "0.73 MB"
+  },
+  "211": {
+    "town": "North Attleborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_attleborough_parcels.geojson",
+    "geojson_size": "3.02 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_attleborough_parcels.gpkg",
+    "gpkg_size": "12.69 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_attleborough_parcels_map.geojson",
+    "map_size": "1.40 MB"
+  },
+  "212": {
+    "town": "North Brookfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_brookfield_parcels.geojson",
+    "geojson_size": "0.65 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_brookfield_parcels.gpkg",
+    "gpkg_size": "2.49 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_brookfield_parcels_map.geojson",
+    "map_size": "0.27 MB"
+  },
+  "213": {
+    "town": "North Reading",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_reading_parcels.geojson",
+    "geojson_size": "1.52 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_reading_parcels.gpkg",
+    "gpkg_size": "6.07 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/north_reading_parcels_map.geojson",
+    "map_size": "0.68 MB"
+  },
+  "214": {
+    "town": "Northampton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northampton_parcels.geojson",
+    "geojson_size": "2.21 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northampton_parcels.gpkg",
+    "gpkg_size": "8.73 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northampton_parcels_map.geojson",
+    "map_size": "0.82 MB"
+  },
+  "215": {
+    "town": "Northborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northborough_parcels.geojson",
+    "geojson_size": "1.98 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northborough_parcels.gpkg",
+    "gpkg_size": "7.13 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northborough_parcels_map.geojson",
+    "map_size": "1.05 MB"
+  },
+  "216": {
+    "town": "Northbridge",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northbridge_parcels.geojson",
+    "geojson_size": "1.70 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northbridge_parcels.gpkg",
+    "gpkg_size": "6.31 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northbridge_parcels_map.geojson",
+    "map_size": "0.78 MB"
+  },
+  "217": {
+    "town": "Northfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northfield_parcels.geojson",
+    "geojson_size": "0.60 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northfield_parcels.gpkg",
+    "gpkg_size": "2.49 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/northfield_parcels_map.geojson",
+    "map_size": "0.31 MB"
+  },
+  "218": {
+    "town": "Norton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norton_parcels.geojson",
+    "geojson_size": "2.17 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norton_parcels.gpkg",
+    "gpkg_size": "7.71 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norton_parcels_map.geojson",
+    "map_size": "1.11 MB"
+  },
+  "219": {
+    "town": "Norwell",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norwell_parcels.geojson",
+    "geojson_size": "1.11 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norwell_parcels.gpkg",
+    "gpkg_size": "4.06 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norwell_parcels_map.geojson",
+    "map_size": "0.42 MB"
+  },
+  "220": {
+    "town": "Norwood",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norwood_parcels.geojson",
+    "geojson_size": "2.24 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norwood_parcels.gpkg",
+    "gpkg_size": "8.02 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/norwood_parcels_map.geojson",
+    "map_size": "0.85 MB"
+  },
+  "221": {
+    "town": "Oak Bluffs",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/oak_bluffs_parcels.geojson",
+    "geojson_size": "1.25 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/oak_bluffs_parcels.gpkg",
+    "gpkg_size": "4.69 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/oak_bluffs_parcels_map.geojson",
+    "map_size": "0.47 MB"
+  },
+  "222": {
+    "town": "Oakham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/oakham_parcels.geojson",
+    "geojson_size": "0.33 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/oakham_parcels.gpkg",
+    "gpkg_size": "1.33 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/oakham_parcels_map.geojson",
+    "map_size": "0.17 MB"
+  },
+  "223": {
+    "town": "Orange",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/orange_parcels.geojson",
+    "geojson_size": "0.88 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/orange_parcels.gpkg",
+    "gpkg_size": "3.34 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/orange_parcels_map.geojson",
+    "map_size": "0.34 MB"
+  },
+  "224": {
+    "town": "Orleans",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/orleans_parcels.geojson",
+    "geojson_size": "1.73 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/orleans_parcels.gpkg",
+    "gpkg_size": "6.00 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/orleans_parcels_map.geojson",
+    "map_size": "0.73 MB"
+  },
+  "225": {
+    "town": "Otis",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/otis_parcels.geojson",
+    "geojson_size": "0.77 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/otis_parcels.gpkg",
+    "gpkg_size": "3.13 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/otis_parcels_map.geojson",
+    "map_size": "0.35 MB"
+  },
+  "226": {
+    "town": "Oxford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/oxford_parcels.geojson",
+    "geojson_size": "1.39 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/oxford_parcels.gpkg",
+    "gpkg_size": "5.38 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/oxford_parcels_map.geojson",
+    "map_size": "0.56 MB"
+  },
+  "227": {
+    "town": "Palmer",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/palmer_parcels.geojson",
+    "geojson_size": "1.37 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/palmer_parcels.gpkg",
+    "gpkg_size": "4.70 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/palmer_parcels_map.geojson",
+    "map_size": "0.47 MB"
+  },
+  "228": {
+    "town": "Paxton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/paxton_parcels.geojson",
+    "geojson_size": "0.52 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/paxton_parcels.gpkg",
+    "gpkg_size": "1.95 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/paxton_parcels_map.geojson",
+    "map_size": "0.21 MB"
+  },
+  "229": {
+    "town": "Peabody",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/peabody_parcels.geojson",
+    "geojson_size": "3.54 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/peabody_parcels.gpkg",
+    "gpkg_size": "12.88 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/peabody_parcels_map.geojson",
+    "map_size": "1.29 MB"
+  },
+  "230": {
+    "town": "Pelham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pelham_parcels.geojson",
+    "geojson_size": "0.20 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pelham_parcels.gpkg",
+    "gpkg_size": "0.80 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pelham_parcels_map.geojson",
+    "map_size": "0.09 MB"
+  },
+  "231": {
+    "town": "Pembroke",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pembroke_parcels.geojson",
+    "geojson_size": "1.54 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pembroke_parcels.gpkg",
+    "gpkg_size": "5.95 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pembroke_parcels_map.geojson",
+    "map_size": "0.55 MB"
+  },
+  "232": {
+    "town": "Pepperell",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pepperell_parcels.geojson",
+    "geojson_size": "1.15 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pepperell_parcels.gpkg",
+    "gpkg_size": "4.36 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pepperell_parcels_map.geojson",
+    "map_size": "0.47 MB"
+  },
+  "233": {
+    "town": "Peru",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/peru_parcels.geojson",
+    "geojson_size": "0.21 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/peru_parcels.gpkg",
+    "gpkg_size": "0.82 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/peru_parcels_map.geojson",
+    "map_size": "0.09 MB"
+  },
+  "234": {
+    "town": "Petersham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/petersham_parcels.geojson",
+    "geojson_size": "0.42 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/petersham_parcels.gpkg",
+    "gpkg_size": "1.45 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/petersham_parcels_map.geojson",
+    "map_size": "0.25 MB"
+  },
+  "235": {
+    "town": "Phillipston",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/phillipston_parcels.geojson",
+    "geojson_size": "0.48 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/phillipston_parcels.gpkg",
+    "gpkg_size": "1.76 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/phillipston_parcels_map.geojson",
+    "map_size": "0.24 MB"
+  },
+  "236": {
+    "town": "Pittsfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pittsfield_parcels.geojson",
+    "geojson_size": "4.37 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pittsfield_parcels.gpkg",
+    "gpkg_size": "15.98 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/pittsfield_parcels_map.geojson",
+    "map_size": "1.75 MB"
+  },
+  "237": {
+    "town": "Plainfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plainfield_parcels.geojson",
+    "geojson_size": "0.23 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plainfield_parcels.gpkg",
+    "gpkg_size": "0.97 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plainfield_parcels_map.geojson",
+    "map_size": "0.12 MB"
+  },
+  "238": {
+    "town": "Plainville",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plainville_parcels.geojson",
+    "geojson_size": "0.93 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plainville_parcels.gpkg",
+    "gpkg_size": "3.53 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plainville_parcels_map.geojson",
+    "map_size": "0.45 MB"
+  },
+  "239": {
+    "town": "Plymouth",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plymouth_parcels.geojson",
+    "geojson_size": "8.07 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plymouth_parcels.gpkg",
+    "gpkg_size": "27.65 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plymouth_parcels_map.geojson",
+    "map_size": "3.59 MB"
+  },
+  "240": {
+    "town": "Plympton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plympton_parcels.geojson",
+    "geojson_size": "0.43 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plympton_parcels.gpkg",
+    "gpkg_size": "1.57 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/plympton_parcels_map.geojson",
+    "map_size": "0.20 MB"
+  },
+  "241": {
+    "town": "Princeton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/princeton_parcels.geojson",
+    "geojson_size": "0.77 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/princeton_parcels.gpkg",
+    "gpkg_size": "2.93 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/princeton_parcels_map.geojson",
+    "map_size": "0.45 MB"
+  },
+  "242": {
+    "town": "Provincetown",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/provincetown_parcels.geojson",
+    "geojson_size": "0.87 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/provincetown_parcels.gpkg",
+    "gpkg_size": "2.95 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/provincetown_parcels_map.geojson",
+    "map_size": "0.28 MB"
+  },
+  "243": {
+    "town": "Quincy",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/quincy_parcels.geojson",
+    "geojson_size": "6.38 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/quincy_parcels.gpkg",
+    "gpkg_size": "20.33 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/quincy_parcels_map.geojson",
+    "map_size": "2.26 MB"
+  },
+  "244": {
+    "town": "Randolph",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/randolph_parcels.geojson",
+    "geojson_size": "2.66 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/randolph_parcels.gpkg",
+    "gpkg_size": "9.65 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/randolph_parcels_map.geojson",
+    "map_size": "1.08 MB"
+  },
+  "245": {
+    "town": "Raynham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/raynham_parcels.geojson",
+    "geojson_size": "1.74 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/raynham_parcels.gpkg",
+    "gpkg_size": "6.32 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/raynham_parcels_map.geojson",
+    "map_size": "0.89 MB"
+  },
+  "246": {
+    "town": "Reading",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/reading_parcels.geojson",
+    "geojson_size": "2.13 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/reading_parcels.gpkg",
+    "gpkg_size": "7.25 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/reading_parcels_map.geojson",
+    "map_size": "0.77 MB"
+  },
+  "247": {
+    "town": "Rehoboth",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rehoboth_parcels.geojson",
+    "geojson_size": "2.10 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rehoboth_parcels.gpkg",
+    "gpkg_size": "7.41 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rehoboth_parcels_map.geojson",
+    "map_size": "1.12 MB"
+  },
+  "248": {
+    "town": "Revere",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/revere_parcels.geojson",
+    "geojson_size": "3.14 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/revere_parcels.gpkg",
+    "gpkg_size": "11.84 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/revere_parcels_map.geojson",
+    "map_size": "1.09 MB"
+  },
+  "249": {
+    "town": "Richmond",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/richmond_parcels.geojson",
+    "geojson_size": "0.35 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/richmond_parcels.gpkg",
+    "gpkg_size": "1.25 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/richmond_parcels_map.geojson",
+    "map_size": "0.15 MB"
+  },
+  "250": {
+    "town": "Rochester",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rochester_parcels.geojson",
+    "geojson_size": "0.86 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rochester_parcels.gpkg",
+    "gpkg_size": "3.24 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rochester_parcels_map.geojson",
+    "map_size": "0.38 MB"
+  },
+  "251": {
+    "town": "Rockland",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rockland_parcels.geojson",
+    "geojson_size": "1.16 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rockland_parcels.gpkg",
+    "gpkg_size": "4.35 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rockland_parcels_map.geojson",
+    "map_size": "0.34 MB"
+  },
+  "252": {
+    "town": "Rockport",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rockport_parcels.geojson",
+    "geojson_size": "0.96 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rockport_parcels.gpkg",
+    "gpkg_size": "3.52 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rockport_parcels_map.geojson",
+    "map_size": "0.31 MB"
+  },
+  "253": {
+    "town": "Rowe",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rowe_parcels.geojson",
+    "geojson_size": "0.21 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rowe_parcels.gpkg",
+    "gpkg_size": "0.93 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rowe_parcels_map.geojson",
+    "map_size": "0.13 MB"
+  },
+  "254": {
+    "town": "Rowley",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rowley_parcels.geojson",
+    "geojson_size": "0.89 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rowley_parcels.gpkg",
+    "gpkg_size": "3.24 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rowley_parcels_map.geojson",
+    "map_size": "0.43 MB"
+  },
+  "255": {
+    "town": "Royalston",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/royalston_parcels.geojson",
+    "geojson_size": "0.46 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/royalston_parcels.gpkg",
+    "gpkg_size": "1.79 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/royalston_parcels_map.geojson",
+    "map_size": "0.28 MB"
+  },
+  "256": {
+    "town": "Russell",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/russell_parcels.geojson",
+    "geojson_size": "0.40 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/russell_parcels.gpkg",
+    "gpkg_size": "1.42 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/russell_parcels_map.geojson",
+    "map_size": "0.25 MB"
+  },
+  "257": {
+    "town": "Rutland",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rutland_parcels.geojson",
+    "geojson_size": "1.64 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rutland_parcels.gpkg",
+    "gpkg_size": "6.62 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/rutland_parcels_map.geojson",
+    "map_size": "0.98 MB"
+  },
+  "258": {
+    "town": "Salem",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/salem_parcels.geojson",
+    "geojson_size": "2.82 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/salem_parcels.gpkg",
+    "gpkg_size": "10.22 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/salem_parcels_map.geojson",
+    "map_size": "1.00 MB"
+  },
+  "259": {
+    "town": "Salisbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/salisbury_parcels.geojson",
+    "geojson_size": "1.21 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/salisbury_parcels.gpkg",
+    "gpkg_size": "4.43 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/salisbury_parcels_map.geojson",
+    "map_size": "0.47 MB"
+  },
+  "260": {
+    "town": "Sandisfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sandisfield_parcels.geojson",
+    "geojson_size": "0.41 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sandisfield_parcels.gpkg",
+    "gpkg_size": "1.41 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sandisfield_parcels_map.geojson",
+    "map_size": "0.21 MB"
+  },
+  "261": {
+    "town": "Sandwich",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sandwich_parcels.geojson",
+    "geojson_size": "2.99 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sandwich_parcels.gpkg",
+    "gpkg_size": "9.95 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sandwich_parcels_map.geojson",
+    "map_size": "1.21 MB"
+  },
+  "262": {
+    "town": "Saugus",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/saugus_parcels.geojson",
+    "geojson_size": "2.60 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/saugus_parcels.gpkg",
+    "gpkg_size": "8.65 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/saugus_parcels_map.geojson",
+    "map_size": "0.95 MB"
+  },
+  "263": {
+    "town": "Savoy",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/savoy_parcels.geojson",
+    "geojson_size": "0.24 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/savoy_parcels.gpkg",
+    "gpkg_size": "0.92 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/savoy_parcels_map.geojson",
+    "map_size": "0.15 MB"
+  },
+  "264": {
+    "town": "Scituate",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/scituate_parcels.geojson",
+    "geojson_size": "2.22 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/scituate_parcels.gpkg",
+    "gpkg_size": "7.99 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/scituate_parcels_map.geojson",
+    "map_size": "0.85 MB"
+  },
+  "265": {
+    "town": "Seekonk",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/seekonk_parcels.geojson",
+    "geojson_size": "1.88 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/seekonk_parcels.gpkg",
+    "gpkg_size": "7.15 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/seekonk_parcels_map.geojson",
+    "map_size": "0.84 MB"
+  },
+  "266": {
+    "town": "Sharon",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sharon_parcels.geojson",
+    "geojson_size": "2.09 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sharon_parcels.gpkg",
+    "gpkg_size": "6.83 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sharon_parcels_map.geojson",
+    "map_size": "0.98 MB"
+  },
+  "267": {
+    "town": "Sheffield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sheffield_parcels.geojson",
+    "geojson_size": "0.85 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sheffield_parcels.gpkg",
+    "gpkg_size": "3.39 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sheffield_parcels_map.geojson",
+    "map_size": "0.42 MB"
+  },
+  "268": {
+    "town": "Shelburne",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shelburne_parcels.geojson",
+    "geojson_size": "0.42 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shelburne_parcels.gpkg",
+    "gpkg_size": "1.46 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shelburne_parcels_map.geojson",
+    "map_size": "0.22 MB"
+  },
+  "269": {
+    "town": "Sherborn",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sherborn_parcels.geojson",
+    "geojson_size": "0.62 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sherborn_parcels.gpkg",
+    "gpkg_size": "2.41 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sherborn_parcels_map.geojson",
+    "map_size": "0.33 MB"
+  },
+  "270": {
+    "town": "Shirley",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shirley_parcels.geojson",
+    "geojson_size": "0.74 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shirley_parcels.gpkg",
+    "gpkg_size": "2.99 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shirley_parcels_map.geojson",
+    "map_size": "0.35 MB"
+  },
+  "271": {
+    "town": "Shrewsbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shrewsbury_parcels.geojson",
+    "geojson_size": "3.04 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shrewsbury_parcels.gpkg",
+    "gpkg_size": "11.79 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shrewsbury_parcels_map.geojson",
+    "map_size": "1.23 MB"
+  },
+  "272": {
+    "town": "Shutesbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shutesbury_parcels.geojson",
+    "geojson_size": "0.44 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shutesbury_parcels.gpkg",
+    "gpkg_size": "1.58 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/shutesbury_parcels_map.geojson",
+    "map_size": "0.22 MB"
+  },
+  "273": {
+    "town": "Somerset",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/somerset_parcels.geojson",
+    "geojson_size": "1.68 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/somerset_parcels.gpkg",
+    "gpkg_size": "6.68 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/somerset_parcels_map.geojson",
+    "map_size": "0.60 MB"
+  },
+  "274": {
+    "town": "Somerville",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/somerville_parcels.geojson",
+    "geojson_size": "3.49 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/somerville_parcels.gpkg",
+    "gpkg_size": "11.92 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/somerville_parcels_map.geojson",
+    "map_size": "0.86 MB"
+  },
+  "275": {
+    "town": "South Hadley",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/south_hadley_parcels.geojson",
+    "geojson_size": "1.73 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/south_hadley_parcels.gpkg",
+    "gpkg_size": "5.75 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/south_hadley_parcels_map.geojson",
+    "map_size": "0.64 MB"
+  },
+  "276": {
+    "town": "Southampton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southampton_parcels.geojson",
+    "geojson_size": "0.95 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southampton_parcels.gpkg",
+    "gpkg_size": "3.41 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southampton_parcels_map.geojson",
+    "map_size": "0.47 MB"
+  },
+  "277": {
+    "town": "Southborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southborough_parcels.geojson",
+    "geojson_size": "1.34 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southborough_parcels.gpkg",
+    "gpkg_size": "5.12 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southborough_parcels_map.geojson",
+    "map_size": "0.68 MB"
+  },
+  "278": {
+    "town": "Southbridge",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southbridge_parcels.geojson",
+    "geojson_size": "1.60 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southbridge_parcels.gpkg",
+    "gpkg_size": "5.79 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southbridge_parcels_map.geojson",
+    "map_size": "0.65 MB"
+  },
+  "279": {
+    "town": "Southwick",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southwick_parcels.geojson",
+    "geojson_size": "1.06 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southwick_parcels.gpkg",
+    "gpkg_size": "4.27 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/southwick_parcels_map.geojson",
+    "map_size": "0.42 MB"
+  },
+  "280": {
+    "town": "Spencer",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/spencer_parcels.geojson",
+    "geojson_size": "1.70 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/spencer_parcels.gpkg",
+    "gpkg_size": "6.19 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/spencer_parcels_map.geojson",
+    "map_size": "0.86 MB"
+  },
+  "281": {
+    "town": "Springfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/springfield_parcels.geojson",
+    "geojson_size": "10.29 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/springfield_parcels.gpkg",
+    "gpkg_size": "36.15 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/springfield_parcels_map.geojson",
+    "map_size": "3.63 MB"
+  },
+  "282": {
+    "town": "Sterling",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sterling_parcels.geojson",
+    "geojson_size": "1.03 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sterling_parcels.gpkg",
+    "gpkg_size": "3.94 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sterling_parcels_map.geojson",
+    "map_size": "0.46 MB"
+  },
+  "283": {
+    "town": "Stockbridge",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stockbridge_parcels.geojson",
+    "geojson_size": "0.63 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stockbridge_parcels.gpkg",
+    "gpkg_size": "2.09 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stockbridge_parcels_map.geojson",
+    "map_size": "0.29 MB"
+  },
+  "284": {
+    "town": "Stoneham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stoneham_parcels.geojson",
+    "geojson_size": "1.58 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stoneham_parcels.gpkg",
+    "gpkg_size": "6.10 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stoneham_parcels_map.geojson",
+    "map_size": "0.51 MB"
+  },
+  "285": {
+    "town": "Stoughton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stoughton_parcels.geojson",
+    "geojson_size": "2.99 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stoughton_parcels.gpkg",
+    "gpkg_size": "10.81 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stoughton_parcels_map.geojson",
+    "map_size": "1.39 MB"
+  },
+  "286": {
+    "town": "Stow",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stow_parcels.geojson",
+    "geojson_size": "0.82 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stow_parcels.gpkg",
+    "gpkg_size": "3.05 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/stow_parcels_map.geojson",
+    "map_size": "0.36 MB"
+  },
+  "287": {
+    "town": "Sturbridge",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sturbridge_parcels.geojson",
+    "geojson_size": "1.12 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sturbridge_parcels.gpkg",
+    "gpkg_size": "4.29 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sturbridge_parcels_map.geojson",
+    "map_size": "0.43 MB"
+  },
+  "288": {
+    "town": "Sudbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sudbury_parcels.geojson",
+    "geojson_size": "2.32 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sudbury_parcels.gpkg",
+    "gpkg_size": "8.82 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sudbury_parcels_map.geojson",
+    "map_size": "1.23 MB"
+  },
+  "289": {
+    "town": "Sunderland",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sunderland_parcels.geojson",
+    "geojson_size": "0.39 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sunderland_parcels.gpkg",
+    "gpkg_size": "1.59 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sunderland_parcels_map.geojson",
+    "map_size": "0.17 MB"
+  },
+  "290": {
+    "town": "Sutton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sutton_parcels.geojson",
+    "geojson_size": "1.32 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sutton_parcels.gpkg",
+    "gpkg_size": "4.98 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/sutton_parcels_map.geojson",
+    "map_size": "0.61 MB"
+  },
+  "291": {
+    "town": "Swampscott",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/swampscott_parcels.geojson",
+    "geojson_size": "1.24 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/swampscott_parcels.gpkg",
+    "gpkg_size": "4.54 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/swampscott_parcels_map.geojson",
+    "map_size": "0.45 MB"
+  },
+  "292": {
+    "town": "Swansea",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/swansea_parcels.geojson",
+    "geojson_size": "1.87 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/swansea_parcels.gpkg",
+    "gpkg_size": "7.22 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/swansea_parcels_map.geojson",
+    "map_size": "0.62 MB"
+  },
+  "293": {
+    "town": "Taunton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/taunton_parcels.geojson",
+    "geojson_size": "5.16 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/taunton_parcels.gpkg",
+    "gpkg_size": "18.41 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/taunton_parcels_map.geojson",
+    "map_size": "1.92 MB"
+  },
+  "294": {
+    "town": "Templeton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/templeton_parcels.geojson",
+    "geojson_size": "1.13 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/templeton_parcels.gpkg",
+    "gpkg_size": "3.77 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/templeton_parcels_map.geojson",
+    "map_size": "0.46 MB"
+  },
+  "295": {
+    "town": "Tewksbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tewksbury_parcels.geojson",
+    "geojson_size": "3.13 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tewksbury_parcels.gpkg",
+    "gpkg_size": "12.34 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tewksbury_parcels_map.geojson",
+    "map_size": "1.46 MB"
+  },
+  "296": {
+    "town": "Tisbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tisbury_parcels.geojson",
+    "geojson_size": "0.90 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tisbury_parcels.gpkg",
+    "gpkg_size": "3.39 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tisbury_parcels_map.geojson",
+    "map_size": "0.35 MB"
+  },
+  "297": {
+    "town": "Tolland",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tolland_parcels.geojson",
+    "geojson_size": "0.32 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tolland_parcels.gpkg",
+    "gpkg_size": "1.30 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tolland_parcels_map.geojson",
+    "map_size": "0.18 MB"
+  },
+  "298": {
+    "town": "Topsfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/topsfield_parcels.geojson",
+    "geojson_size": "1.03 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/topsfield_parcels.gpkg",
+    "gpkg_size": "3.86 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/topsfield_parcels_map.geojson",
+    "map_size": "0.62 MB"
+  },
+  "299": {
+    "town": "Townsend",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/townsend_parcels.geojson",
+    "geojson_size": "1.02 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/townsend_parcels.gpkg",
+    "gpkg_size": "3.77 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/townsend_parcels_map.geojson",
+    "map_size": "0.46 MB"
+  },
+  "300": {
+    "town": "Truro",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/truro_parcels.geojson",
+    "geojson_size": "1.27 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/truro_parcels.gpkg",
+    "gpkg_size": "4.55 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/truro_parcels_map.geojson",
+    "map_size": "0.68 MB"
+  },
+  "301": {
+    "town": "Tyngsborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tyngsborough_parcels.geojson",
+    "geojson_size": "1.04 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tyngsborough_parcels.gpkg",
+    "gpkg_size": "4.09 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tyngsborough_parcels_map.geojson",
+    "map_size": "0.41 MB"
+  },
+  "302": {
+    "town": "Tyringham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tyringham_parcels.geojson",
+    "geojson_size": "0.17 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tyringham_parcels.gpkg",
+    "gpkg_size": "0.73 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/tyringham_parcels_map.geojson",
+    "map_size": "0.09 MB"
+  },
+  "303": {
+    "town": "Upton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/upton_parcels.geojson",
+    "geojson_size": "1.01 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/upton_parcels.gpkg",
+    "gpkg_size": "3.61 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/upton_parcels_map.geojson",
+    "map_size": "0.51 MB"
+  },
+  "304": {
+    "town": "Uxbridge",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/uxbridge_parcels.geojson",
+    "geojson_size": "1.48 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/uxbridge_parcels.gpkg",
+    "gpkg_size": "5.59 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/uxbridge_parcels_map.geojson",
+    "map_size": "0.60 MB"
+  },
+  "305": {
+    "town": "Wakefield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wakefield_parcels.geojson",
+    "geojson_size": "2.21 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wakefield_parcels.gpkg",
+    "gpkg_size": "7.95 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wakefield_parcels_map.geojson",
+    "map_size": "0.73 MB"
+  },
+  "306": {
+    "town": "Wales",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wales_parcels.geojson",
+    "geojson_size": "0.30 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wales_parcels.gpkg",
+    "gpkg_size": "1.21 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wales_parcels_map.geojson",
+    "map_size": "0.12 MB"
+  },
+  "307": {
+    "town": "Walpole",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/walpole_parcels.geojson",
+    "geojson_size": "2.47 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/walpole_parcels.gpkg",
+    "gpkg_size": "8.73 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/walpole_parcels_map.geojson",
+    "map_size": "0.98 MB"
+  },
+  "308": {
+    "town": "Waltham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/waltham_parcels.geojson",
+    "geojson_size": "3.35 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/waltham_parcels.gpkg",
+    "gpkg_size": "11.79 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/waltham_parcels_map.geojson",
+    "map_size": "0.94 MB"
+  },
+  "309": {
+    "town": "Ware",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ware_parcels.geojson",
+    "geojson_size": "1.29 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ware_parcels.gpkg",
+    "gpkg_size": "4.08 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/ware_parcels_map.geojson",
+    "map_size": "0.57 MB"
+  },
+  "310": {
+    "town": "Wareham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wareham_parcels.geojson",
+    "geojson_size": "4.22 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wareham_parcels.gpkg",
+    "gpkg_size": "13.53 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wareham_parcels_map.geojson",
+    "map_size": "1.84 MB"
+  },
+  "311": {
+    "town": "Warren",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/warren_parcels.geojson",
+    "geojson_size": "0.73 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/warren_parcels.gpkg",
+    "gpkg_size": "2.44 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/warren_parcels_map.geojson",
+    "map_size": "0.31 MB"
+  },
+  "312": {
+    "town": "Warwick",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/warwick_parcels.geojson",
+    "geojson_size": "0.26 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/warwick_parcels.gpkg",
+    "gpkg_size": "0.96 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/warwick_parcels_map.geojson",
+    "map_size": "0.14 MB"
+  },
+  "313": {
+    "town": "Washington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/washington_parcels.geojson",
+    "geojson_size": "0.25 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/washington_parcels.gpkg",
+    "gpkg_size": "0.92 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/washington_parcels_map.geojson",
+    "map_size": "0.16 MB"
+  },
+  "314": {
+    "town": "Watertown",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/watertown_parcels.geojson",
+    "geojson_size": "2.05 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/watertown_parcels.gpkg",
+    "gpkg_size": "7.12 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/watertown_parcels_map.geojson",
+    "map_size": "0.56 MB"
+  },
+  "315": {
+    "town": "Wayland",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wayland_parcels.geojson",
+    "geojson_size": "1.96 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wayland_parcels.gpkg",
+    "gpkg_size": "7.09 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wayland_parcels_map.geojson",
+    "map_size": "1.13 MB"
+  },
+  "316": {
+    "town": "Webster",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/webster_parcels.geojson",
+    "geojson_size": "1.52 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/webster_parcels.gpkg",
+    "gpkg_size": "5.53 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/webster_parcels_map.geojson",
+    "map_size": "0.55 MB"
+  },
+  "317": {
+    "town": "Wellesley",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wellesley_parcels.geojson",
+    "geojson_size": "2.14 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wellesley_parcels.gpkg",
+    "gpkg_size": "8.43 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wellesley_parcels_map.geojson",
+    "map_size": "0.94 MB"
+  },
+  "318": {
+    "town": "Wellfleet",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wellfleet_parcels.geojson",
+    "geojson_size": "1.71 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wellfleet_parcels.gpkg",
+    "gpkg_size": "5.60 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wellfleet_parcels_map.geojson",
+    "map_size": "0.85 MB"
+  },
+  "319": {
+    "town": "Wendell",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wendell_parcels.geojson",
+    "geojson_size": "0.27 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wendell_parcels.gpkg",
+    "gpkg_size": "1.11 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wendell_parcels_map.geojson",
+    "map_size": "0.16 MB"
+  },
+  "320": {
+    "town": "Wenham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wenham_parcels.geojson",
+    "geojson_size": "0.53 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wenham_parcels.gpkg",
+    "gpkg_size": "2.12 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wenham_parcels_map.geojson",
+    "map_size": "0.30 MB"
+  },
+  "321": {
+    "town": "West Boylston",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_boylston_parcels.geojson",
+    "geojson_size": "0.88 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_boylston_parcels.gpkg",
+    "gpkg_size": "3.61 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_boylston_parcels_map.geojson",
+    "map_size": "0.43 MB"
+  },
+  "322": {
+    "town": "West Bridgewater",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_bridgewater_parcels.geojson",
+    "geojson_size": "0.92 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_bridgewater_parcels.gpkg",
+    "gpkg_size": "3.37 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_bridgewater_parcels_map.geojson",
+    "map_size": "0.39 MB"
+  },
+  "323": {
+    "town": "West Brookfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_brookfield_parcels.geojson",
+    "geojson_size": "0.64 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_brookfield_parcels.gpkg",
+    "gpkg_size": "2.69 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_brookfield_parcels_map.geojson",
+    "map_size": "0.28 MB"
+  },
+  "324": {
+    "town": "West Newbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_newbury_parcels.geojson",
+    "geojson_size": "0.55 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_newbury_parcels.gpkg",
+    "gpkg_size": "2.07 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_newbury_parcels_map.geojson",
+    "map_size": "0.23 MB"
+  },
+  "325": {
+    "town": "West Springfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_springfield_parcels.geojson",
+    "geojson_size": "2.87 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_springfield_parcels.gpkg",
+    "gpkg_size": "10.73 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_springfield_parcels_map.geojson",
+    "map_size": "1.40 MB"
+  },
+  "326": {
+    "town": "West Stockbridge",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_stockbridge_parcels.geojson",
+    "geojson_size": "0.39 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_stockbridge_parcels.gpkg",
+    "gpkg_size": "1.39 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_stockbridge_parcels_map.geojson",
+    "map_size": "0.20 MB"
+  },
+  "327": {
+    "town": "West Tisbury",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_tisbury_parcels.geojson",
+    "geojson_size": "0.99 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_tisbury_parcels.gpkg",
+    "gpkg_size": "3.30 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/west_tisbury_parcels_map.geojson",
+    "map_size": "0.51 MB"
+  },
+  "328": {
+    "town": "Westborough",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westborough_parcels.geojson",
+    "geojson_size": "2.14 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westborough_parcels.gpkg",
+    "gpkg_size": "8.51 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westborough_parcels_map.geojson",
+    "map_size": "1.16 MB"
+  },
+  "329": {
+    "town": "Westfield",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westfield_parcels.geojson",
+    "geojson_size": "3.40 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westfield_parcels.gpkg",
+    "gpkg_size": "11.64 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westfield_parcels_map.geojson",
+    "map_size": "1.15 MB"
+  },
+  "330": {
+    "town": "Westford",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westford_parcels.geojson",
+    "geojson_size": "2.58 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westford_parcels.gpkg",
+    "gpkg_size": "9.98 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westford_parcels_map.geojson",
+    "map_size": "1.24 MB"
+  },
+  "331": {
+    "town": "Westhampton",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westhampton_parcels.geojson",
+    "geojson_size": "0.32 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westhampton_parcels.gpkg",
+    "gpkg_size": "1.32 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westhampton_parcels_map.geojson",
+    "map_size": "0.14 MB"
+  },
+  "332": {
+    "town": "Westminster",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westminster_parcels.geojson",
+    "geojson_size": "1.26 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westminster_parcels.gpkg",
+    "gpkg_size": "4.91 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westminster_parcels_map.geojson",
+    "map_size": "0.64 MB"
+  },
+  "333": {
+    "town": "Weston",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/weston_parcels.geojson",
+    "geojson_size": "1.92 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/weston_parcels.gpkg",
+    "gpkg_size": "7.74 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/weston_parcels_map.geojson",
+    "map_size": "1.20 MB"
+  },
+  "334": {
+    "town": "Westport",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westport_parcels.geojson",
+    "geojson_size": "2.63 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westport_parcels.gpkg",
+    "gpkg_size": "9.47 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westport_parcels_map.geojson",
+    "map_size": "1.16 MB"
+  },
+  "335": {
+    "town": "Westwood",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westwood_parcels.geojson",
+    "geojson_size": "1.51 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westwood_parcels.gpkg",
+    "gpkg_size": "5.24 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/westwood_parcels_map.geojson",
+    "map_size": "0.66 MB"
+  },
+  "336": {
+    "town": "Weymouth",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/weymouth_parcels.geojson",
+    "geojson_size": "4.86 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/weymouth_parcels.gpkg",
+    "gpkg_size": "16.11 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/weymouth_parcels_map.geojson",
+    "map_size": "1.96 MB"
+  },
+  "337": {
+    "town": "Whately",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/whately_parcels.geojson",
+    "geojson_size": "0.38 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/whately_parcels.gpkg",
+    "gpkg_size": "1.52 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/whately_parcels_map.geojson",
+    "map_size": "0.21 MB"
+  },
+  "338": {
+    "town": "Whitman",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/whitman_parcels.geojson",
+    "geojson_size": "1.10 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/whitman_parcels.gpkg",
+    "gpkg_size": "4.09 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/whitman_parcels_map.geojson",
+    "map_size": "0.34 MB"
+  },
+  "339": {
+    "town": "Wilbraham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wilbraham_parcels.geojson",
+    "geojson_size": "1.41 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wilbraham_parcels.gpkg",
+    "gpkg_size": "5.19 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wilbraham_parcels_map.geojson",
+    "map_size": "0.48 MB"
+  },
+  "340": {
+    "town": "Williamsburg",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/williamsburg_parcels.geojson",
+    "geojson_size": "0.39 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/williamsburg_parcels.gpkg",
+    "gpkg_size": "1.49 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/williamsburg_parcels_map.geojson",
+    "map_size": "0.18 MB"
+  },
+  "341": {
+    "town": "Williamstown",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/williamstown_parcels.geojson",
+    "geojson_size": "0.96 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/williamstown_parcels.gpkg",
+    "gpkg_size": "3.31 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/williamstown_parcels_map.geojson",
+    "map_size": "0.46 MB"
+  },
+  "342": {
+    "town": "Wilmington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wilmington_parcels.geojson",
+    "geojson_size": "2.14 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wilmington_parcels.gpkg",
+    "gpkg_size": "8.68 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wilmington_parcels_map.geojson",
+    "map_size": "0.84 MB"
+  },
+  "343": {
+    "town": "Winchendon",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/winchendon_parcels.geojson",
+    "geojson_size": "1.58 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/winchendon_parcels.gpkg",
+    "gpkg_size": "5.21 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/winchendon_parcels_map.geojson",
+    "map_size": "0.77 MB"
+  },
+  "344": {
+    "town": "Winchester",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/winchester_parcels.geojson",
+    "geojson_size": "1.93 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/winchester_parcels.gpkg",
+    "gpkg_size": "6.80 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/winchester_parcels_map.geojson",
+    "map_size": "0.72 MB"
+  },
+  "345": {
+    "town": "Windsor",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/windsor_parcels.geojson",
+    "geojson_size": "0.30 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/windsor_parcels.gpkg",
+    "gpkg_size": "1.26 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/windsor_parcels_map.geojson",
+    "map_size": "0.17 MB"
+  },
+  "346": {
+    "town": "Winthrop",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/winthrop_parcels.geojson",
+    "geojson_size": "1.24 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/winthrop_parcels.gpkg",
+    "gpkg_size": "4.16 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/winthrop_parcels_map.geojson",
+    "map_size": "0.40 MB"
+  },
+  "347": {
+    "town": "Woburn",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/woburn_parcels.geojson",
+    "geojson_size": "2.70 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/woburn_parcels.gpkg",
+    "gpkg_size": "10.38 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/woburn_parcels_map.geojson",
+    "map_size": "1.03 MB"
+  },
+  "348": {
+    "town": "Worcester",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/worcester_parcels.geojson",
+    "geojson_size": "11.68 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/worcester_parcels.gpkg",
+    "gpkg_size": "39.71 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/worcester_parcels_map.geojson",
+    "map_size": "3.74 MB"
+  },
+  "349": {
+    "town": "Worthington",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/worthington_parcels.geojson",
+    "geojson_size": "0.31 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/worthington_parcels.gpkg",
+    "gpkg_size": "1.10 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/worthington_parcels_map.geojson",
+    "map_size": "0.16 MB"
+  },
+  "350": {
+    "town": "Wrentham",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wrentham_parcels.geojson",
+    "geojson_size": "1.51 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wrentham_parcels.gpkg",
+    "gpkg_size": "5.60 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/wrentham_parcels_map.geojson",
+    "map_size": "0.73 MB"
+  },
+  "351": {
+    "town": "Yarmouth",
+    "geojson": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/yarmouth_parcels.geojson",
+    "geojson_size": "4.51 MB",
+    "gpkg": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/yarmouth_parcels.gpkg",
+    "gpkg_size": "17.61 MB",
+    "map": "https://mapc-parcels-downloads.s3.amazonaws.com/latest/yarmouth_parcels_map.geojson",
+    "map_size": "1.96 MB"
+  }
+}

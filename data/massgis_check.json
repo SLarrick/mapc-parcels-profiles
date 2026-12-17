@@ -1,0 +1,66 @@
+{
+ "30": {
+  "massgis_parcels": 11590,
+  "massgis_file_date": "2026-07-22"
+ },
+ "71": {
+  "massgis_parcels": 7996,
+  "massgis_file_date": "2024-10-22"
+ },
+ "92": {
+  "massgis_parcels": 2135,
+  "massgis_file_date": "2026-09-29"
+ },
+ "107": {
+  "massgis_parcels": 12984,
+  "massgis_file_date": "2026-09-17"
+ },
+ "119": {
+  "massgis_parcels": 2784,
+  "massgis_file_date": "2026-05-22"
+ },
+ "144": {
+  "massgis_parcels": 5326,
+  "massgis_file_date": "2025-08-19"
+ },
+ "166": {
+  "massgis_parcels": 2398,
+  "massgis_file_date": "2026-08-27"
+ },
+ "168": {
+  "massgis_parcels": 7913,
+  "massgis_file_date": "2026-10-30"
+ },
+ "184": {
+  "massgis_parcels": 2967,
+  "massgis_file_date": "2026-02-27"
+ },
+ "196": {
+  "massgis_parcels": 1413,
+  "massgis_file_date": "2026-09-29"
+ },
+ "229": {
+  "massgis_parcels": 14315,
+  "massgis_file_date": "2025-12-24"
+ },
+ "252": {
+  "massgis_parcels": 4000,
+  "massgis_file_date": "2025-09-18"
+ },
+ "258": {
+  "massgis_parcels": 9707,
+  "massgis_file_date": "2026-01-29"
+ },
+ "291": {
+  "massgis_parcels": 4591,
+  "massgis_file_date": "2026-09-29"
+ },
+ "298": {
+  "massgis_parcels": 2335,
+  "massgis_file_date": "2026-03-31"
+ },
+ "320": {
+  "massgis_parcels": 1484,
+  "massgis_file_date": "2025-06-24"
+ }
+}

@@ -1,0 +1,711 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<link rel="stylesheet" href="fonts.css">
+<style>
+  /* MAPC map design standards: Open Sans; charcoal #3A3F40 text, #5E6364 secondary,
+     denim #104C90 accent; borders #BAC0C2; muted surface #F5F6F6. The page keeps a
+     light surface in every theme because the MAPC palettes are made for one. */
+  .pd { --pd-ink: #3A3F40; --pd-ink2: #5E6364; --pd-galaxy: #0B1618; --pd-denim: #104C90;
+        --pd-line: #BAC0C2; --pd-muted: #F5F6F6; --pd-ice: #D4EFFC;
+        container-type: inline-size; background: #FFFFFF; color: var(--pd-ink);
+        font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif; font-size: 16px; line-height: 1.5;
+        border-radius: 12px; padding: clamp(16px, 3cqi, 32px); display: flex; flex-direction: column; gap: 24px; }
+  .pd *, .pd *::before, .pd *::after { box-sizing: border-box; }
+  .pd a { color: var(--pd-denim); }
+  .pd :focus-visible { outline: 2px solid var(--pd-denim); outline-offset: 2px; }
+
+  .pd-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; }
+  .pd-brand { display: flex; align-items: center; gap: 16px; min-width: 0; }
+  .pd-logo { width: 96px; height: auto; flex: none; }
+  .pd-brand-text { border-left: 1px solid var(--pd-line); padding-left: 16px; min-width: 0; }
+  .pd-title { margin: 0; font-size: 24px; font-weight: 700; line-height: 1.25; color: var(--pd-galaxy); }
+  .pd-kicker { margin: 0; font-size: 14px; color: var(--pd-ink2); }
+  .pd-pick { display: flex; flex-direction: column; gap: 4px; font-size: 14px; font-weight: 600; }
+  .pd-pick .dash-select { min-width: 15rem; font-family: inherit; font-size: 16px; color: var(--pd-ink);
+        background-color: #FFFFFF; border: 1px solid var(--pd-ink2); border-radius: 6px; min-height: 44px; }
+  .pd-ramp { display: flex; height: 6px; border-radius: 3px; overflow: hidden; margin-top: -8px; }
+  .pd-ramp span { flex: 1; }
+
+  .pd-hello h2 { margin: 0; font-size: clamp(28px, 5cqi, 40px); font-weight: 700; line-height: 1.15; color: var(--pd-galaxy); }
+  .pd-takeaway { margin: 8px 0 0; font-size: 18px; max-width: 60ch; }
+  .pd-takeaway b { font-weight: 700; color: var(--pd-denim); }
+  .pd-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+  .pd-chips li { background: var(--pd-ice); color: var(--pd-galaxy); border-radius: 999px; padding: 2px 12px; font-size: 14px; }
+
+  .pd-top { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: 16px; align-items: start; }
+  .pd-side { display: grid; gap: 16px; }
+  @container (max-width: 760px) { .pd-top { grid-template-columns: minmax(0, 1fr); } .pd-side { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); } }
+
+  .pd-card { background: var(--pd-muted); border: 1px solid var(--pd-line); border-radius: 10px; padding: 16px 18px;
+        display: flex; flex-direction: column; gap: 2px; min-width: 0; position: relative; }
+  .pd-card::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 4px; border-radius: 0 3px 3px 0; background: var(--pd-accent, var(--pd-denim)); }
+  .pd-card h3 { margin: 0 0 2px; font-size: 14px; font-weight: 700; color: var(--pd-ink2); }
+  .pd-big { font-size: 30px; font-weight: 700; line-height: 1.2; color: var(--pd-galaxy); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .pd-unit { font-size: 16px; font-weight: 400; color: var(--pd-ink2); }
+  .pd-second { font-size: 16px; font-variant-numeric: tabular-nums; }
+  .pd-note { margin: 6px 0 0; font-size: 13px; color: var(--pd-ink2); line-height: 1.45; }
+  .pd-grid .pd-big { font-size: 26px; }
+  .pd-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
+
+  .pd-mapcard { background: #FFFFFF; border: 1px solid var(--pd-line); border-radius: 10px; padding: 16px; min-width: 0; }
+  .pd-mapcard-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; position: relative; }
+  .pd-dl { position: static; }
+  .pd-dl > summary { list-style: none; cursor: pointer; min-height: 36px; display: inline-flex; align-items: center; gap: 6px;
+        padding: 4px 14px; border-radius: 999px; border: 1px solid var(--pd-denim); color: var(--pd-denim); background: #FFFFFF;
+        font-size: 14px; font-weight: 600; }
+  .pd-dl > summary::-webkit-details-marker { display: none; }
+  .pd-dl > summary::before { content: "\2193"; font-weight: 700; }
+  .pd-dl[open] > summary { background: var(--pd-denim); color: #FFFFFF; }
+  .pd-dl-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; width: min(340px, 100%); background: #FFFFFF;
+        border: 1px solid var(--pd-line); border-radius: 10px; box-shadow: 0 6px 20px rgba(11,22,24,0.14); padding: 6px; }
+  .pd-dl-menu a { display: block; padding: 8px 10px; border-radius: 6px; text-decoration: none; color: var(--pd-ink); }
+  .pd-dl-menu a:hover { background: var(--pd-muted); }
+  .pd-dl-menu b { color: var(--pd-denim); font-weight: 700; }
+  .pd-dl-size { color: var(--pd-ink2); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .pd-dl-menu small { display: block; font-size: 13px; color: var(--pd-ink2); line-height: 1.4; }
+  .pd-dl-menu p { margin: 4px 10px 6px; font-size: 12px; color: var(--pd-ink2); line-height: 1.45; border-top: 1px solid var(--pd-line); padding-top: 8px; }
+  .pd-mapcard h3 { margin: 0; font-size: 16px; font-weight: 700; color: var(--pd-galaxy); }
+  .pd-mapcard > p { margin: 2px 0 12px; font-size: 14px; color: var(--pd-ink2); }
+  .pd-map { position: relative; min-height: 320px; background: #FFFFFF; border: 1px solid #E3E6E7; border-radius: 6px; overflow: hidden; }
+  .pd-focus-chip { position: absolute; left: 8px; top: 8px; background: #FFFFFF; border: 1px solid var(--pd-line); border-radius: 999px; padding: 2px 12px; font-size: 13px; font-weight: 600; color: var(--pd-galaxy); max-width: calc(100% - 64px); }
+  .pd-focus-chip[hidden] { display: none; }
+  .pd-map canvas { display: block; width: 100%; touch-action: none; cursor: grab; }
+  .pd-map canvas:active { cursor: grabbing; }
+  .pd-map-msg[hidden], .pd-tip[hidden] { display: none; }
+  .pd-map-msg { position: absolute; inset: 0; pointer-events: none; display: flex; align-items: center; justify-content: center; color: var(--pd-ink2); font-size: 14px; }
+  .pd-zoom { position: absolute; top: 8px; right: 8px; display: flex; flex-direction: column; gap: 4px; }
+  .pd-zoom button { width: 36px; height: 36px; border-radius: 6px; border: 1px solid var(--pd-line); background: #FFFFFF;
+        color: var(--pd-galaxy); font: 700 18px/1 "Open Sans", Arial, sans-serif; cursor: pointer; }
+  .pd-zoom button.pd-reset { font-size: 12px; }
+  .pd-tip { position: absolute; pointer-events: none; background: #FFFFFF; border: 1px solid var(--pd-line); border-radius: 6px;
+        box-shadow: 0 4px 14px rgba(11, 22, 24, 0.16); padding: 8px 10px; font-size: 14px; line-height: 1.35; max-width: 240px; z-index: 2; }
+  .pd-tip strong { display: block; color: var(--pd-galaxy); }
+  .pd-tip span { color: var(--pd-ink2); }
+  .pd-show { align-self: flex-start; margin-top: 10px; min-height: 36px; padding: 4px 14px; border-radius: 999px; border: 1px solid var(--pd-denim);
+        background: #FFFFFF; color: var(--pd-denim); font: 600 14px/1.2 "Open Sans", Arial, sans-serif; cursor: pointer; }
+  .pd-show[aria-pressed="true"] { background: var(--pd-denim); color: #FFFFFF; }
+  .pd-show[aria-pressed="true"]::before { content: "\2713  "; }
+  .pd-dist { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: 16px; align-items: start; }
+  @container (max-width: 760px) { .pd-dist { grid-template-columns: minmax(0, 1fr); } }
+  .pd-chartcard { background: #FFFFFF; border: 1px solid var(--pd-line); border-radius: 10px; padding: 16px; min-width: 0; }
+  .pd-chartcard h3 { margin: 0; font-size: 16px; font-weight: 700; color: var(--pd-galaxy); }
+  .pd-chartcard > p { margin: 2px 0 8px; font-size: 14px; color: var(--pd-ink2); }
+  .pd-hist { position: relative; min-height: 280px; }
+  .pd-hist svg { display: block; overflow: visible; }
+  .pd-hist text { font-family: "Open Sans", Arial, sans-serif; font-size: 12px; fill: var(--pd-ink2); }
+  .pd-hist .pd-hist-med { fill: var(--pd-galaxy); font-weight: 600; }
+  .pd-grid3 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .pd-table th .pd-sort { all: unset; cursor: pointer; color: inherit; font-weight: 600; text-decoration: none; }
+  .pd-table th .pd-sort:focus-visible { outline: 2px solid var(--pd-denim); outline-offset: 2px; }
+  .pd-table th[aria-sort="ascending"] .pd-sort::after { content: " \25B2"; font-size: 10px; }
+  .pd-table th[aria-sort="descending"] .pd-sort::after { content: " \25BC"; font-size: 10px; }
+
+  .pd-details { border-top: 1px solid var(--pd-line); padding-top: 16px; }
+  .pd-details summary { cursor: pointer; font-weight: 700; color: var(--pd-galaxy); }
+  .pd-details p, .pd-details li { color: var(--pd-ink2); font-size: 14px; }
+  .pd-tablewrap { overflow-x: auto; margin-top: 12px; }
+  .pd-table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+  .pd-table th, .pd-table td { padding: 6px 8px; border-bottom: 1px solid #E3E6E7; text-align: right; white-space: nowrap; }
+  .pd-table th:first-child, .pd-table td:first-child { text-align: left; }
+  .pd-table th { color: var(--pd-ink2); font-weight: 600; vertical-align: bottom; white-space: normal; min-width: 72px; }
+  .pd-table tr.pd-on td { background: var(--pd-ice); font-weight: 600; }
+  .pd-table button { all: unset; cursor: pointer; color: var(--pd-denim); text-decoration: underline; text-underline-offset: 2px; }
+  .pd-error { color: #A94110; margin: 0; font-weight: 600; }
+  .pd-error:empty { display: none; }
+  .pd-foot { font-size: 12px; color: var(--pd-ink2); margin: 0; }
+</style>
+
+<div class="pd">
+  <header class="pd-head" id="intro">
+    <div class="pd-brand">
+      <svg class="pd-logo" role="img" aria-label="MAPC, Metropolitan Area Planning Council" viewBox="0 0 1034.2 512.7"><path fill="#0b1618" d="M1034.2,406.4l-3.9-47.9-15.9-42.6-29.6-36.5-38.9-11-14.9,10.3,21.5,27.8,2-18.7,25.4,13.6,2.2,38.7,6.9,1.8,7.4-11.6,6.9,14.3-2.1,27-54.1,16.5-13.7,10.2-8.9,1,10.2-9.5-39.8,2-35.9-19.8-6.4-45.5-31.2-6.5-6.9-8.1,17.4-7.4-14.9-22-23.5-41.6-16.5-16.5-25.9-11-9.4-11-14.9,4.7,11,4.7,3.9,8.6-14.9,1.6-3.9-8.6-4.7,4.7-7.8-6.3,5.5-6.3-12.6-.8,8.6-11,13.3-5.5-7.1-19.6,6.3-11.8,2.3,9.4h12.6l-5.5-8.6,1.6-6.3h11l3.9-7.1,11.8-6.3-13.3-13.3,43.2-14.1,11-11.8v9.4l8.6-2.3,3.9-13.3,10.2-6.3v-11l-10.2,3.1v-8.6h-11l-7.1,11.8-21.2,3.1,6.3-7.1-4.3-1.4,4-3.9-19.7-46.5,3.8-1.5-3.7-17.1h-10.6L740.6,0l-43.1,13.5-8.1,14.1-13.4-1.4-21.8,8.2-1.9,17-5.6-4.1-21.6,15.8H55.8L0,309.4h603.5l-1.6,43.8h19v26.8l7.5-13.3v-21.1h-18.7l1.4-39.5,16.7-8.5,8.6,7.1,62-28.2-5.5-11,7.8-6.3,8.7,8.6,13.3-7.1h10.2l15.7,20.4,8.6-3.1,4.7,22,38.3,5.8,2.9,4.5,14.2,16.7,28.5,6,6.2,44,41,22.6,21.4-1.1-3.4,3.2,3,6.5,22.2-2.5,13.6-10.4,58.3-17.8,2.6-34.2-13.6-28.2-8.4,13.1-1.8-31.3-35.5-19,28.9,8.2,27.1,33.1,15.3,40.5,1.6,19.8-2-5.4-13.9,25.4,13.3,13.3c-.3,2.6-1,7.8-2.1,13.9-1.2,9.4-2.8,20-3.5,24.8l-2.8.6,6.2-28.5-9-9-102.5,13.8-6.2,10.2-5.1.6,2.2-5-6-4.2-14,13.2-5.8,17.4-42.3,3.7-7.1,3.7,2.2-5.6,2.6-32.8,6.8-18.7-17.4-22.5-40.5,45.5-28,3.9-22.4,20.5,14.1,16.1,7.3-3-10.9-12.5,15.3-14,28.5-4,36.4-40.8,9.3,12-5.6,15.3-2.5,32.6-6.1,15.2,5.3,4.6,14.2-8.2,46.4-4.1,6.5-19.5,21.2-2.5,6.3-10.2,95.3-12.9,3.5,3.5-7.9,35.9,19.2-4.1.4-2.5s2.4-15,3.9-27.4c1.6-8.7,2.4-15.7,2.4-16l.2-1.8-2.2-2.2,6.7-1.5h0ZM684.4,102.2h-13.4l-8.6-3.1-7.1,11-10.2,7.1v14.9l-18.8-2.4-9.4-10.2h-13.3l-7.8,10.2h-11l-12.6-18.8-14.9,11.8,1.6,15.7-7.8,6.3,3.9,8.6-12.6.8-14.2-7-3.9,23.6,15.7,9.4-4.7,14.9,18.8,23.6-10.2,7.9v19.6l8.6,2.4,1.6,19.6,19.6,19.6,2,14.4H9.4L61.8,70.6h565.6l19.2-14,11.6,8.5,2.8-25.3,15.9-6,16.5,1.7,9.1-15.8,37-11.6,10.4,6.7h6.7l1,4.9-10.1,3.9,3.1,16.8,8-4.4,14.6,34.6-3.1,3.1-1.8-.6-3.1-8.6-6.3,2.3-4-8.6-38.5,18-.8,18.8-14.1-4.7s-17.2,11.8-17.2,11.8ZM758.9,27.4l-2.8,1.5v-.4c0,0,2.8-1.1,2.8-1.1ZM809.2,305.8l-.2-.3,4.1-9.5,8.6,6.3-8.1,8.7-4.4-5.2h0ZM946.9,287.1l-5.2-6.7,5.5-3.8.8.2-1.1,10.3ZM1017.8,398.2l3.3-6,5.4,14.7-8.7-8.7h0ZM448.9,509.6h0s0,0,0,0ZM95.7,411.4l-56.5-87.1H4.7v185.2h32.2v-132.6l58.1,86.3h.8l58.1-87.1v132.6h32.2v-184.5h-33.7l-56.5,87.2h0ZM302.9,322.7l-81.6,186.8h33l18.8-44.7h87.1l18.8,44.7h34.5l-80.8-186.8h-29.8ZM285.6,435.8l31.4-73.8,32.2,73.8h-63.6,0ZM662.1,413.8l-3.1,2.6.3,6.2,22.4,30.4,2.9,15,8.5,4.9-4.2-22.1c0-.5-.3-1.1-.7-1.5l-26.1-35.4h0ZM521.9,324.3h-73v185.2h33v-59.6h36.9c40.8,0,73.8-22,73.8-62.8v-.8c0-36.9-27.5-62-70.6-62h0ZM559.6,387.1c0,19.6-15.7,33-40,33h-37.7v-66.7h37.7c24.3,0,40,11,40,33v.8h0ZM715.8,482.8c-35.3,0-61.2-29.8-61.2-65.9v-.8c0-36.1,25.9-65.1,61.2-65.1,19.6.5,38.2,8.7,51.8,22.8l21.2-24.3c-18.9-19.5-45.1-30-72.2-29-52-.9-94.9,40.5-95.8,92.5,0,1.1,0,2.1,0,3.2v.8c-1.3,51.5,39.3,94.4,90.8,95.8,1.1,0,2.2,0,3.3,0h0c28.8.9,56.5-11.2,75.3-33l-21.2-21.2c-15.7,14.9-30.6,24.3-53.4,24.3h0Z"/></svg>
+      <div class="pd-brand-text">
+        <h1 class="pd-title">Parcel profiles</h1>
+        <p class="pd-kicker">North Shore Task Force subregion · pilot</p>
+      </div>
+    </div>
+    <label class="pd-pick" id="picker">Municipality
+      <select class="dash-select" data-draw="town-picker" aria-label="Municipality" data-source="towns"></select>
+    </label>
+  </header>
+  <div class="pd-ramp" aria-hidden="true"><span style="background:#D4EFFC"></span><span style="background:#7DC5E2"></span><span style="background:#0396C6"></span><span style="background:#0D61A0"></span><span style="background:#033177"></span></div>
+  <p class="pd-error" data-draw="load-error"></p>
+
+  <section class="pd-hello" id="summary">
+    <h2><span class="dash-skeleton" data-draw="v" data-col="name">—</span></h2>
+    <p class="pd-takeaway"><b><span class="dash-skeleton" data-draw="v" data-col="parcels">—</span></b> land parcels, a typical (median) parcel of <b><span class="dash-skeleton" data-draw="v" data-col="median_sqft">—</span> sq ft</b>, and <b><span class="dash-skeleton" data-draw="v" data-col="parcels_per_sqmi">—</span></b> parcels per square mile of land.</p>
+    <ul class="pd-chips">
+      <li><span data-draw="v" data-col="community_type">—</span></li>
+      <li><span data-draw="v" data-col="land_area_sqmi">—</span> sq mi of land</li>
+      <li><span data-draw="v" data-col="population">—</span> residents (<span data-draw="v" data-col="population_year">—</span>)</li>
+    </ul>
+  </section>
+
+  <div class="pd-top">
+    <article class="pd-mapcard" id="card-map" data-embeddable>
+      <div class="pd-mapcard-head">
+        <h3>Parcel map</h3>
+        <details class="pd-dl" id="downloads">
+          <summary>Download parcels</summary>
+          <div class="pd-dl-menu" data-draw="downloads"></div>
+        </details>
+      </div>
+      <p>Parcel boundaries. Scroll or pinch to zoom, drag to pan, and point at a parcel for its address and size. "Show on map" on the largest and smallest parcel cards finds them here.</p>
+      <div class="pd-map" data-draw="parcel-map"></div>
+    </article>
+
+    <div class="pd-side">
+      <article class="pd-card" id="card-parcels" data-embeddable>
+        <h3>Number of parcels</h3>
+        <div class="pd-big"><span class="dash-skeleton" data-draw="v" data-col="parcels">—</span></div>
+        <p class="pd-note">Land parcels: a condo complex counts once. <span data-draw="v" data-col="parcels_tax">—</span> are standalone lots mapped as "TAX" parcels. Streets, rail and water are left out.</p>
+      </article>
+      <article class="pd-card" id="card-density" data-embeddable style="--pd-accent:#0396C6">
+        <h3>Parcels per square mile</h3>
+        <div class="pd-big"><span class="dash-skeleton" data-draw="v" data-col="parcels_per_sqmi">—</span></div>
+        <p class="pd-note">Per square mile of land, water excluded. Parcels cover <span data-draw="v" data-col="parcel_area_pct_of_land">—</span>% of that land; streets fill most of the rest.</p>
+      </article>
+      <article class="pd-card" id="card-capita" data-embeddable style="--pd-accent:#7DC5E2">
+        <h3>Parcels per capita</h3>
+        <div class="pd-big"><span class="dash-skeleton" data-draw="v" data-col="parcels_per_capita">—</span></div>
+        <div class="pd-second"><span data-draw="v" data-col="parcels_per_1000_residents">—</span> per 1,000 residents</div>
+      </article>
+    </div>
+  </div>
+
+  <div class="pd-dist">
+    <article class="pd-chartcard" id="card-histogram" data-embeddable>
+      <h3>Parcels by size</h3>
+      <p>How many parcels fall in each size range. The ranges widen as parcels get bigger, so small house lots and large estates both show. The darker bar holds the median.</p>
+      <div class="pd-hist" data-draw="histogram"></div>
+    </article>
+    <div class="pd-side">
+    <article class="pd-card" id="card-median" data-embeddable>
+      <h3>Median parcel size</h3>
+      <div class="pd-big"><span class="dash-skeleton" data-draw="v" data-col="median_sqft">—</span> <span class="pd-unit">sq ft</span></div>
+      <div class="pd-second"><span data-draw="v" data-col="median_acres">—</span> acres</div>
+      <p class="pd-note">Half of the parcels are smaller, half larger.</p>
+    </article>
+    <article class="pd-card" id="card-mean" data-embeddable>
+      <h3>Average parcel size</h3>
+      <div class="pd-big"><span class="dash-skeleton" data-draw="v" data-col="mean_sqft">—</span> <span class="pd-unit">sq ft</span></div>
+      <div class="pd-second"><span data-draw="v" data-col="mean_acres">—</span> acres</div>
+      <p class="pd-note">Total parcel area divided by the number of parcels. A few very large parcels pull it above the median.</p>
+    </article>
+    </div>
+  </div>
+
+  <div class="pd-grid pd-grid3">
+    <article class="pd-card" id="card-largest" data-embeddable style="--pd-accent:#033177">
+      <h3>Largest parcel</h3>
+      <div class="pd-big"><span class="dash-skeleton" data-draw="v" data-col="largest_sqft">—</span> <span class="pd-unit">sq ft</span></div>
+      <div class="pd-second"><span data-draw="v" data-col="largest_acres">—</span> acres</div>
+      <p class="pd-note"><span data-draw="v" data-col="largest_address">—</span><span data-draw="maplink" data-which="largest"></span></p>
+      <button type="button" class="pd-show" data-focus="largest" aria-pressed="false">Show on map</button>
+    </article>
+    <article class="pd-card" id="card-smallest" data-embeddable style="--pd-accent:#7DC5E2">
+      <h3>Smallest parcel</h3>
+      <div class="pd-big"><span class="dash-skeleton" data-draw="v" data-col="smallest_sqft">—</span> <span class="pd-unit">sq ft</span></div>
+      <div class="pd-second"><span data-draw="v" data-col="smallest_acres">—</span> acres</div>
+      <p class="pd-note"><span data-draw="v" data-col="smallest_address">—</span><span data-draw="maplink" data-which="smallest"></span></p>
+      <p class="pd-note"><span data-draw="v" data-col="parcels_under_500_sqft">—</span> parcels are under 500 sq ft. Many look like remnant strips or pieces conveyed between neighbors; each has an owner and an assessed value, so they are counted.</p>
+      <button type="button" class="pd-show" data-focus="smallest" aria-pressed="false">Show on map</button>
+    </article>
+    <article class="pd-card" id="card-smallest-built" data-embeddable style="--pd-accent:#0396C6">
+      <h3>Smallest parcel with a principal building</h3>
+      <div class="pd-big"><span class="dash-skeleton" data-draw="v" data-col="smallest_built_sqft">—</span> <span class="pd-unit">sq ft</span></div>
+      <div class="pd-second"><span data-draw="v" data-col="smallest_built_acres">—</span> acres</div>
+      <p class="pd-note"><span data-draw="v" data-col="smallest_built_address">—</span><span data-draw="maplink" data-which="smallest_built"></span></p>
+      <p class="pd-note">Assessor records a building area and building value, and the land use is not accessory land (code 106, such as a lot holding only a garage).</p>
+      <button type="button" class="pd-show" data-focus="smallest_built" aria-pressed="false">Show on map</button>
+    </article>
+  </div>
+
+  <details class="pd-details" id="all-towns">
+    <summary>All 16 NSTF municipalities, with the MassGIS count check</summary>
+    <p>Select a column heading to sort, or a name to show that municipality above. "MassGIS parcels" counts land parcels in MassGIS's own file for the town; small differences come from MassGIS edits published after MAPC's release.</p>
+    <div class="pd-tablewrap">
+      <table class="pd-table" data-source="towns" data-row-key="name">
+        <thead><tr>
+          <th data-field="name" aria-sort="ascending"><button type="button" class="pd-sort" data-sort="name">Municipality</button></th>
+          <th data-field="parcels"><button type="button" class="pd-sort" data-sort="parcels">Parcels</button></th>
+          <th data-field="massgis_parcels"><button type="button" class="pd-sort" data-sort="massgis_parcels">MassGIS parcels</button></th>
+          <th data-field="parcels_minus_massgis"><button type="button" class="pd-sort" data-sort="parcels_minus_massgis">Difference</button></th>
+          <th data-field="massgis_file_date"><button type="button" class="pd-sort" data-sort="massgis_file_date">MassGIS file date</button></th>
+          <th data-field="median_sqft"><button type="button" class="pd-sort" data-sort="median_sqft">Median sq ft</button></th>
+          <th data-field="mean_sqft"><button type="button" class="pd-sort" data-sort="mean_sqft">Average sq ft</button></th>
+          <th data-field="largest_sqft"><button type="button" class="pd-sort" data-sort="largest_sqft">Largest sq ft</button></th>
+          <th data-field="smallest_sqft"><button type="button" class="pd-sort" data-sort="smallest_sqft">Smallest sq ft</button></th>
+          <th data-field="smallest_built_sqft"><button type="button" class="pd-sort" data-sort="smallest_built_sqft">Smallest with building, sq ft</button></th>
+          <th data-field="parcels_per_sqmi"><button type="button" class="pd-sort" data-sort="parcels_per_sqmi">Parcels per sq mi</button></th>
+          <th data-field="parcels_per_1000_residents"><button type="button" class="pd-sort" data-sort="parcels_per_1000_residents">Per 1,000 residents</button></th>
+          <th data-field="parcel_area_pct_of_land"><button type="button" class="pd-sort" data-sort="parcel_area_pct_of_land">Parcel area, % of land</button></th>
+        </tr></thead>
+        <tbody data-draw="town-table"></tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="pd-details" id="notes">
+    <summary>Definitions, sources and caveats</summary>
+    <ul>
+      <li><strong>Parcel:</strong> a polygon in MAPC's Massachusetts Land Parcels layer (October 2026 release) of type FEE or TAX. A condo complex is one polygon, so it counts once. Street, private-way, rail and water polygons are excluded.</li>
+      <li><strong>Town assignment:</strong> the layer leaves some parcels without a municipality. Each is placed in a town by the point its MassGIS LOC_ID records, inside MassGIS town boundaries. Coastal parcels whose point falls just past the surveyed shoreline go to the town they overlap most, or the nearest town within 100 m (<span data-draw="v" data-col="parcels_assigned_by_location">—</span> polygons placed in this town). <span data-draw="v" data-col="statewide_parcels_without_town">—</span> statewide stay unplaced: offshore islets more than 100 m from any town.</li>
+      <li><strong>Parcel size:</strong> the polygon's mapped area (Massachusetts State Plane), in square feet and acres. The assessor's lot-size field is not used because it holds obvious errors.</li>
+      <li><strong>Land area:</strong> 2020 Census Gazetteer, county subdivisions, land only. Where parcels run into ponds or tidal areas that the Census counts as water, parcel area can pass 100% of land.</li>
+      <li><strong>Population:</strong> MAPC DataCommon dataset 316, Census population estimates.</li>
+      <li><strong>Map:</strong> parcel outlines simplified to half a meter for drawing; sizes in the tooltip are the full-detail areas. No basemap is shown.</li>
+      <li><strong>Size ranges:</strong> the histogram counts every land parcel in the town's outline file, so its bars add up to the parcel count.</li>
+    </ul>
+  </details>
+  <p class="pd-foot">Metropolitan Area Planning Council · Parcel data: MAPC, from MassGIS standardized assessors' parcels · Population: MAPC DataCommon · Land area: U.S. Census Bureau</p>
+</div>
+
+<script>
+  window.pdTown = window.pdTown || null;
+
+  window.pdRows = function (d) {
+    return d.data.filter((r) => r.subregion === 'NSTF')
+      .sort((a, b) => String(a.name).localeCompare(String(b.name)));
+  };
+  window.pdRow = function (d) {
+    const rows = window.pdRows(d);
+    return rows.find((r) => Number(r.muni_id) === window.pdTown) || rows[0];
+  };
+  const pdNum = new Intl.NumberFormat('en-US', { maximumFractionDigits: 8 });
+  window.pdFmt = function (v, col) {
+    if (v === null || v === undefined || v === '') return '—';
+    if (col === 'population_year' || col === 'massgis_file_date') return String(v);
+    if (col === 'parcels_minus_massgis' && typeof v === 'number' && v > 0) return '+' + pdNum.format(v);
+    return typeof v === 'number' ? pdNum.format(v) : String(v);
+  };
+  window.pdFocus = null;
+  window.pdSort = window.pdSort || { col: 'name', dir: 1 };
+  window.pdSetFocus = function (f) {
+    window.pdFocus = f;
+    document.querySelectorAll('.pd-show').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.focus === f)));
+  };
+  window.pdSelect = function (id) {
+    window.pdTown = Number(id);
+    window.pdSetFocus(null);
+    ['town-picker', 'v', 'maplink', 'downloads', 'town-table', 'parcel-map', 'histogram'].forEach((n) => dash.draw(n));
+  };
+  // download menu: close on outside click or Escape
+  document.addEventListener('click', (e) => {
+    const dl = document.getElementById('downloads');
+    if (dl && dl.open && !dl.contains(e.target)) dl.open = false;
+  });
+  document.addEventListener('keydown', (e) => {
+    const dl = document.getElementById('downloads');
+    if (e.key === 'Escape' && dl && dl.open) { dl.open = false; dl.querySelector('summary').focus(); }
+  });
+  document.querySelectorAll('.pd-show').forEach((b) => {
+    b.addEventListener('click', () => {
+      window.pdSetFocus(window.pdFocus === b.dataset.focus ? null : b.dataset.focus);
+      dash.draw('parcel-map');
+      const m = document.getElementById('card-map');
+      if (m && window.pdFocus) m.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
+  });
+  document.querySelectorAll('.pd-sort').forEach((b) => {
+    b.addEventListener('click', () => {
+      const col = b.dataset.sort, cur = window.pdSort;
+      window.pdSort = { col, dir: cur.col === col ? -cur.dir : (col === 'name' || col === 'massgis_file_date' ? 1 : -1) };
+      document.querySelectorAll('.pd-table th').forEach((th) => {
+        const on = th.querySelector('.pd-sort') && th.querySelector('.pd-sort').dataset.sort === col;
+        if (on) th.setAttribute('aria-sort', window.pdSort.dir > 0 ? 'ascending' : 'descending'); else th.removeAttribute('aria-sort');
+      });
+      dash.draw('town-table');
+    });
+  });
+
+  // Parcel counts by size range, one calculation per pilot town, from its outline file.
+  window.pdNstf = [30, 71, 92, 107, 119, 144, 166, 168, 184, 196, 229, 252, 258, 291, 298, 320];
+  window.pdNstf.forEach((id) => dash.calc('hist_' + id, {
+    inputs: ['map_' + id],
+    title: 'Parcels by size range',
+    description: 'Number of land parcels in each size range, counted from the town\'s parcel outline file.',
+    fn: (parcels) => {
+      const edges = [0, 1000, 1500, 2500, 4000, 6000, 10000, 15000, 25000, 43560, 87120, 217800, 435600, Infinity];
+      const labels = ['Under 1,000 sq ft', '1,000 to 1,500 sq ft', '1,500 to 2,500 sq ft', '2,500 to 4,000 sq ft',
+        '4,000 to 6,000 sq ft', '6,000 to 10,000 sq ft', '10,000 to 15,000 sq ft', '15,000 to 25,000 sq ft',
+        '25,000 sq ft to 1 acre', '1 to 2 acres', '2 to 5 acres', '5 to 10 acres', '10 acres or more'];
+      const counts = labels.map(() => 0);
+      parcels.forEach((p) => {
+        const s = Number(p.sqft);
+        let i = 0;
+        while (i < labels.length - 1 && s >= edges[i + 1]) i++;
+        counts[i]++;
+      });
+      const total = parcels.length || 1;
+      return labels.map((range, i) => ({ range, min_sqft: edges[i], max_sqft: edges[i + 1] === Infinity ? null : edges[i + 1],
+        parcels: counts[i], share_pct: Math.round(1000 * counts[i] / total) / 10 }));
+    },
+  }));
+
+  dash.draw('histogram', (el) => {
+    const td = dash.data('towns');
+    const r = td.status === 'ok' ? window.pdRow(td) : null;
+    if (!r) { el.textContent = td.status === 'error' ? 'The parcel data did not load.' : '—'; return; }
+    const id = 'hist_' + r.muni_id;
+    el.dataset.source = id + ' towns';
+    const d = dash.data(id);
+    if (d.status === 'loading' || d.data === null) { el.textContent = d.status === 'error' ? 'The size chart for ' + r.name + ' did not load.' : 'Loading…'; return; }
+    if (d.status !== 'ok' || !Array.isArray(d.data)) { el.textContent = 'The size chart for ' + r.name + ' did not load.'; return; }
+    const bins = d.data;
+    const W = el.clientWidth || 600, H = 280, m = { t: 22, r: 8, b: 34, l: 44 };
+    const f = new Intl.NumberFormat('en-US');
+    const x = d3.scaleBand().domain(bins.map((b, i) => i)).range([m.l, W - m.r]).paddingInner(0);
+    const y = d3.scaleLinear().domain([0, d3.max(bins, (b) => b.parcels) || 1]).nice(4).range([H - m.b, m.t]);
+    const med = Number(r.median_sqft);
+    const medBin = bins.findIndex((b) => med >= b.min_sqft && (b.max_sqft === null || med < b.max_sqft));
+    const svg = d3.create('svg').attr('width', W).attr('height', H).attr('role', 'img')
+      .attr('aria-label', 'Histogram of parcel sizes in ' + r.name + '. Most parcels fall in the ' + (bins[d3.maxIndex(bins, (b) => b.parcels)] || {}).range + ' range.');
+    svg.append('g').selectAll('line').data(y.ticks(4)).join('line')
+      .attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v))
+      .attr('stroke', (v) => v === 0 ? '#8C9294' : '#E3E6E7').attr('stroke-width', 1);
+    svg.append('g').selectAll('text').data(y.ticks(4)).join('text')
+      .attr('x', m.l - 6).attr('y', (v) => y(v)).attr('dy', '0.32em').attr('text-anchor', 'end').text((v) => f.format(v));
+    const bw = Math.max(1, x.bandwidth() - 2);
+    const bar = (b, i) => { const x0 = x(i) + 1, y0 = y(b.parcels), y1 = y(0), rr = Math.min(4, bw / 2, y1 - y0);
+      return `M${x0},${y1}V${y0 + rr}Q${x0},${y0} ${x0 + rr},${y0}H${x0 + bw - rr}Q${x0 + bw},${y0} ${x0 + bw},${y0 + rr}V${y1}Z`; };
+    svg.append('g').selectAll('path').data(bins).join('path')
+      .attr('d', (b, i) => b.parcels ? bar(b, i) : '')
+      .attr('fill', (b, i) => i === medBin ? '#104C90' : '#7DC5E2');
+    if (medBin >= 0) svg.append('text').attr('class', 'pd-hist-med').attr('x', x(medBin) + x.bandwidth() / 2)
+      .attr('y', y(bins[medBin].parcels) - 6).attr('text-anchor', 'middle').text('Median');
+    const ticks = ['', '1k', '1.5k', '2.5k', '4k', '6k', '10k', '15k', '25k', '1 ac', '2 ac', '5 ac', '10 ac'];
+    const every = W < 520 ? 2 : 1;
+    svg.append('g').selectAll('text').data(ticks.map((t, i) => [t, i]).filter(([t, i]) => t && i % every === 0)).join('text')
+      .attr('x', ([, i]) => x(i)).attr('y', H - m.b + 16).attr('text-anchor', 'middle').text(([t]) => t);
+    svg.append('text').attr('x', W - m.r).attr('y', H - 2).attr('text-anchor', 'end').text('Parcel size (sq ft, then acres)');
+    const tip = document.createElement('div');
+    tip.className = 'pd-tip'; tip.hidden = true;
+    svg.append('g').selectAll('rect').data(bins).join('rect')
+      .attr('x', (b, i) => x(i)).attr('y', m.t).attr('width', x.bandwidth()).attr('height', H - m.b - m.t)
+      .attr('fill', 'transparent')
+      .on('pointerenter pointermove', (ev, b) => {
+        const s1 = document.createElement('strong'); s1.textContent = b.range;
+        const s2 = document.createElement('span'); s2.textContent = f.format(b.parcels) + ' parcels (' + b.share_pct + '%)';
+        tip.replaceChildren(s1, s2); tip.hidden = false;
+        const [px, py] = d3.pointer(ev, el);
+        tip.style.left = Math.min(Math.max(4, px + 12), W - tip.offsetWidth - 4) + 'px';
+        tip.style.top = Math.max(0, py - tip.offsetHeight - 8) + 'px';
+      })
+      .on('pointerleave', () => { tip.hidden = true; });
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  function pdMark(r, col, text) {
+    const s = document.createElement('span');
+    s.dataset.source = 'towns';
+    s.dataset.field = col;
+    s.dataset.where = 'muni_id=' + r.muni_id;
+    s.textContent = text;
+    return s;
+  }
+
+  dash.draw('town-picker', (sel) => {
+    const d = dash.data('towns');
+    const rows = d.status === 'ok' ? window.pdRows(d) : [];
+    const cur = d.status === 'ok' ? window.pdRow(d) : null;
+    sel.replaceChildren(...rows.map((r) => new Option(r.name, String(r.muni_id))));
+    if (cur) sel.value = String(cur.muni_id);
+    sel.onchange = () => window.pdSelect(sel.value);
+  });
+
+  dash.draw('load-error', (el) => {
+    const d = dash.data('towns');
+    el.textContent = d.status === 'error' ? 'The parcel data did not load, so the figures below are empty.' : '';
+  });
+
+  dash.draw('v', (el) => {
+    const d = dash.data('towns');
+    const col = el.dataset.col;
+    if (d.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const r = window.pdRow(d);
+    if (!r) { el.textContent = '—'; return; }
+    const txt = r[col] === '(no address)' ? 'No address on record' : window.pdFmt(r[col], col);
+    el.replaceChildren(pdMark(r, col, txt));
+  });
+
+  dash.draw('maplink', (el) => {
+    const d = dash.data('towns');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const r = window.pdRow(d);
+    const addr = r && r[el.dataset.which + '_address'];
+    if (!addr || addr === '(no address)') { el.replaceChildren(); el.hidden = false; return; }
+    const a = document.createElement('a');
+    a.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(addr + ', ' + r.name + ', MA');
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = 'street map';
+    el.replaceChildren(document.createTextNode(' · '), a);
+  });
+
+  dash.draw('downloads', (el) => {
+    const d = dash.data('towns');
+    const det = el.closest('details');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const r = window.pdRow(d);
+    const items = [
+      ['geojson', 'GeoJSON', 'Every assessor field. Opens in most GIS and web tools.'],
+      ['gpkg', 'GeoPackage', 'Every assessor field. Best for QGIS or ArcGIS Pro.'],
+      ['map', 'Light GeoJSON', 'Address, land use, lot size and value only, for web maps.'],
+    ].filter(([k]) => r && r['download_' + k + '_url']);
+    if (det) det.hidden = !items.length;
+    const kids = items.map(([k, label, desc]) => {
+      const a = document.createElement('a');
+      a.href = r['download_' + k + '_url'];
+      a.setAttribute('download', '');
+      a.rel = 'noopener';
+      const b = document.createElement('b'); b.textContent = label;
+      const sz = document.createElement('span'); sz.className = 'pd-dl-size'; sz.textContent = ' · ' + (r['download_' + k + '_size'] || '');
+      const sm = document.createElement('small'); sm.textContent = desc;
+      a.append(b, sz, sm);
+      a.setAttribute('aria-label', 'Download ' + r.name + ' parcels as ' + label + ', ' + (r['download_' + k + '_size'] || ''));
+      return a;
+    });
+    const note = document.createElement('p');
+    note.textContent = r ? (r.name + ' parcels from MAPC\'s parcel downloads, as the source layer tags them. A few coastal parcels this dashboard places by location may not be in these files.') : '';
+    el.replaceChildren(...kids, note);
+  });
+
+  // ---------- Parcel map (canvas) ----------
+  window.pdGeo = window.pdGeo || {};
+
+  function pdParse(key, rows) {
+    const c = window.pdGeo[key];
+    if (c && c.rows === rows) return c;
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    const ps = rows.map((r) => {
+      let bx0 = Infinity, by0 = Infinity, bx1 = -Infinity, by1 = -Infinity;
+      const rings = String(r.g || '').split(';').filter(Boolean).map((s) => {
+        const a = s.split(',');
+        const pts = new Float64Array(a.length);
+        let x = 0, y = 0;
+        for (let i = 0; i < a.length; i += 2) {
+          x += +a[i]; y += +a[i + 1];
+          pts[i] = x; pts[i + 1] = y;
+          if (x < bx0) bx0 = x; if (x > bx1) bx1 = x; if (y < by0) by0 = y; if (y > by1) by1 = y;
+        }
+        return pts;
+      });
+      if (bx0 < x0) x0 = bx0; if (bx1 > x1) x1 = bx1; if (by0 < y0) y0 = by0; if (by1 > y1) y1 = by1;
+      return { id: Number(r.id), sqft: Number(r.sqft), addr: r.addr, rings, bx0, by0, bx1, by1 };
+    });
+    // grid index of bounding boxes for hit testing
+    const n = 80, cw = (x1 - x0) / n || 1, ch = (y1 - y0) / n || 1, grid = new Map();
+    ps.forEach((p, i) => {
+      for (let gx = Math.floor((p.bx0 - x0) / cw); gx <= Math.floor((p.bx1 - x0) / cw); gx++)
+        for (let gy = Math.floor((p.by0 - y0) / ch); gy <= Math.floor((p.by1 - y0) / ch); gy++) {
+          const k = gx * 1000 + gy; if (!grid.has(k)) grid.set(k, []); grid.get(k).push(i);
+        }
+    });
+    const pathFor = (list) => { const p = new Path2D(); list.forEach((q) => q.rings.forEach((r) => { p.moveTo(r[0], r[1]); for (let i = 2; i < r.length; i += 2) p.lineTo(r[i], r[i + 1]); p.closePath(); })); return p; };
+    const all = pathFor(ps);
+    // default view: the whole town, every parcel included (islands too)
+    const view = { x0, y0, x1, y1 };
+    const out = { rows, ps, x0, y0, x1, y1, view, grid, cw, ch, all, pathFor };
+    window.pdGeo[key] = out;
+    return out;
+  }
+
+  function pdInside(p, x, y) {
+    if (x < p.bx0 || x > p.bx1 || y < p.by0 || y > p.by1) return false;
+    let c = false;
+    p.rings.forEach((r) => {
+      for (let i = 0, j = r.length - 2; i < r.length; j = i, i += 2) {
+        const xi = r[i], yi = r[i + 1], xj = r[j], yj = r[j + 1];
+        if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c;
+      }
+    });
+    return c;
+  }
+
+  dash.draw('parcel-map', {
+    mount(el) {
+      const canvas = document.createElement('canvas');
+      canvas.setAttribute('role', 'img');
+      const msg = document.createElement('div');
+      msg.className = 'pd-map-msg';
+      const tip = document.createElement('div');
+      tip.className = 'pd-tip';
+      tip.hidden = true;
+      const zoom = document.createElement('div');
+      zoom.className = 'pd-zoom';
+      const mk = (t, label, cls) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.setAttribute('aria-label', label); if (cls) b.className = cls; zoom.appendChild(b); return b; };
+      const zin = mk('+', 'Zoom in'), zout = mk('−', 'Zoom out'), zreset = mk('All', 'Show the whole municipality', 'pd-reset');
+      const chip = document.createElement('div');
+      chip.className = 'pd-focus-chip';
+      chip.hidden = true;
+      el.replaceChildren(canvas, msg, zoom, chip, tip);
+      const st = { canvas, msg, tip, chip, focusKey: null, t: d3.zoomIdentity, key: null, geo: null, hover: null, marks: [], base: null, raf: 0 };
+      const zb = d3.zoom().scaleExtent([0.5, 400]).on('zoom', (ev) => { st.t = ev.transform; st.tip.hidden = true; st.hover = null; st.req(); });
+      st.zb = zb;
+      d3.select(canvas).call(zb).on('dblclick.zoom', null);
+      zin.onclick = () => d3.select(canvas).transition().duration(250).call(zb.scaleBy, 2);
+      zout.onclick = () => d3.select(canvas).transition().duration(250).call(zb.scaleBy, 0.5);
+      zreset.onclick = () => d3.select(canvas).transition().duration(300).call(zb.transform, d3.zoomIdentity);
+
+      st.toData = (X, Y) => { const b = st.base, t = st.t; return [((X - t.x) / t.k - b.ox) / b.s, b.y1 - ((Y - t.y) / t.k - b.oy) / b.s]; };
+      st.toScreen = (x, y) => { const b = st.base, t = st.t; return [t.x + t.k * (b.s * x + b.ox), t.y + t.k * (b.s * (b.y1 - y) + b.oy)]; };
+      st.hit = (X, Y) => {
+        const g = st.geo; if (!g || !st.base) return null;
+        const [x, y] = st.toData(X, Y);
+        const k = Math.floor((x - g.x0) / g.cw) * 1000 + Math.floor((y - g.y0) / g.ch);
+        const list = g.grid.get(k) || [];
+        for (let i = list.length - 1; i >= 0; i--) if (pdInside(g.ps[list[i]], x, y)) return g.ps[list[i]];
+        return null;
+      };
+      st.draw = () => {
+        st.raf = 0;
+        const g = st.geo, b = st.base; if (!g || !b) return;
+        const ctx = canvas.getContext('2d'), dpr = window.devicePixelRatio || 1, t = st.t;
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        const sc = t.k * b.s;
+        ctx.setTransform(dpr * sc, 0, 0, -dpr * sc, dpr * (t.x + t.k * b.ox), dpr * (t.y + t.k * (b.s * b.y1 + b.oy)));
+        ctx.lineJoin = 'round';
+        ctx.strokeStyle = 'rgba(58, 63, 64, 0.7)';
+        ctx.lineWidth = (t.k < 2 ? 0.5 : 0.9) / sc;
+        ctx.stroke(g.all);
+        const outline = (p) => { const path = g.pathFor([p]); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 5 / sc; ctx.stroke(path); ctx.strokeStyle = '#0B1618'; ctx.lineWidth = 2.5 / sc; ctx.stroke(path); };
+        st.marks.forEach((m) => m.p && outline(m.p));
+        if (st.hover) outline(st.hover);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        st.marks.forEach((m) => {
+          if (!m.p) return;
+          const [X0, Y0] = st.toScreen(m.p.bx0, m.p.by1), [X1, Y1] = st.toScreen(m.p.bx1, m.p.by0);
+          if (Math.max(X1 - X0, Y1 - Y0) > 24) return;
+          const R = Math.max(14, Math.max(X1 - X0, Y1 - Y0) / 2 + 8);
+          ctx.beginPath(); ctx.arc((X0 + X1) / 2, (Y0 + Y1) / 2, R, 0, 2 * Math.PI);
+          ctx.lineWidth = 5; ctx.strokeStyle = '#FFFFFF'; ctx.stroke();
+          ctx.lineWidth = 2.5; ctx.strokeStyle = '#104C90'; ctx.stroke();
+        });
+      };
+      st.req = () => { if (!st.raf) st.raf = requestAnimationFrame(st.draw); };
+
+      const showTip = (ev) => {
+        const r = canvas.getBoundingClientRect();
+        const X = ev.clientX - r.left, Y = ev.clientY - r.top;
+        const p = st.hit(X, Y);
+        if (p !== st.hover) { st.hover = p; st.req(); }
+        if (!p) { tip.hidden = true; return; }
+        const f = new Intl.NumberFormat('en-US');
+        const s = document.createElement('strong'); s.textContent = p.addr || 'No address on record';
+        const a = document.createElement('span'); a.textContent = f.format(p.sqft) + ' sq ft · ' + (p.sqft / 43560).toFixed(p.sqft < 4356 ? 3 : 2) + ' acres';
+        tip.replaceChildren(s, a);
+        tip.hidden = false;
+        const w = tip.offsetWidth, h = tip.offsetHeight;
+        tip.style.left = Math.min(Math.max(4, X + 14), canvas.clientWidth - w - 4) + 'px';
+        tip.style.top = (Y + 14 + h > canvas.clientHeight ? Y - h - 10 : Y + 14) + 'px';
+      };
+      canvas.addEventListener('pointermove', (ev) => { if (ev.pointerType === 'mouse' && !ev.buttons) showTip(ev); });
+      canvas.addEventListener('click', showTip);
+      canvas.addEventListener('pointerleave', () => { tip.hidden = true; if (st.hover) { st.hover = null; st.req(); } });
+      return st;
+    },
+    update(el, st) {
+      const td = dash.data('towns');
+      if (td.status !== 'ok') { st.msg.textContent = td.status === 'loading' ? 'Loading…' : 'The parcel map is not available.'; return; }
+      const r = window.pdRow(td);
+      if (!r) return;
+      const key = 'map_' + r.muni_id;
+      el.dataset.source = key + ' towns';
+      const d = dash.data(key);
+      if (d.status === 'loading') { st.msg.textContent = 'Loading the parcel map for ' + r.name + '…'; st.msg.hidden = false; return; }
+      if (d.status !== 'ok' || !Array.isArray(d.data) || !d.data.length) {
+        st.msg.textContent = d.status === 'error' ? 'The parcel map for ' + r.name + ' did not load.' : 'No parcel map for ' + r.name + ' yet.';
+        st.msg.hidden = false; st.geo = null;
+        const ctx = st.canvas.getContext('2d'); ctx.clearRect(0, 0, st.canvas.width, st.canvas.height);
+        return;
+      }
+      st.msg.hidden = true;
+      const g = pdParse(key, d.data);
+      const W = el.clientWidth || 600;
+      const v = g.view, w = Math.max(v.x1 - v.x0, 1), h = Math.max(v.y1 - v.y0, 1);
+      const H = Math.round(Math.min(Math.max(W * (h / w), 320), 640));
+      const dpr = window.devicePixelRatio || 1;
+      st.canvas.width = Math.round(W * dpr); st.canvas.height = Math.round(H * dpr);
+      st.canvas.style.height = H + 'px';
+      const s = Math.min(W / w, H / h) * 0.9;
+      st.base = { s, ox: (W - w * s) / 2 - v.x0 * s, oy: (H - h * s) / 2 - (g.y1 - v.y1) * s, y1: g.y1 };
+      const ex = (x, y) => [s * x + st.base.ox, s * (g.y1 - y) + st.base.oy];
+      const [ax, ay] = ex(g.x0, g.y1), [bx, by] = ex(g.x1, g.y0);
+      st.zb.extent([[0, 0], [W, H]]).scaleExtent([0.5, 400])
+        .translateExtent([[Math.min(ax, 0) - W * 0.2, Math.min(ay, 0) - H * 0.2], [Math.max(bx, W) + W * 0.2, Math.max(by, H) + H * 0.2]]);
+      if (st.key !== key || st.W !== W) {
+        st.key = key; st.W = W; st.geo = g; st.hover = null; st.tip.hidden = true; st.focusKey = key + '|';
+        d3.select(st.canvas).call(st.zb.transform, d3.zoomIdentity);
+      }
+      st.geo = g;
+      const focus = window.pdFocus;
+      const fp = focus ? g.ps.find((p) => p.id === Number(r[focus + '_objectid'])) : null;
+      st.marks = fp ? [{ p: fp }] : [];
+      const names = { largest: 'Largest parcel', smallest: 'Smallest parcel', smallest_built: 'Smallest parcel with a principal building' };
+      st.chip.hidden = !fp;
+      st.chip.textContent = fp ? names[focus] + (fp.addr ? ' · ' + fp.addr : '') : '';
+      st.canvas.setAttribute('aria-label', 'Map of the boundaries of ' + pdNum.format(g.ps.length) + ' land parcels in ' + r.name + (fp ? ', zoomed to the ' + names[focus].toLowerCase() : '') + '.');
+      const fk = key + '|' + (focus || '');
+      if (st.focusKey !== fk) {
+        st.focusKey = fk;
+        let tr = d3.zoomIdentity;
+        if (fp) {
+          const b = st.base, bx = b.s * (fp.bx0 + fp.bx1) / 2 + b.ox, by = b.s * (b.y1 - (fp.by0 + fp.by1) / 2) + b.oy;
+          const size = Math.max((fp.bx1 - fp.bx0) * b.s, (fp.by1 - fp.by0) * b.s, 0.01);
+          const k = Math.min(Math.max(Math.min(W, H) * 0.4 / size, 1), 80);
+          tr = d3.zoomIdentity.translate(W / 2 - k * bx, H / 2 - k * by).scale(k);
+        }
+        d3.select(st.canvas).transition().duration(600).call(st.zb.transform, tr);
+      }
+      st.draw();
+    },
+  });
+
+  dash.draw('town-table', (tb) => {
+    const d = dash.data('towns');
+    if (d.status !== 'ok') {
+      const tr = document.createElement('tr');
+      const td = document.createElement('td');
+      td.colSpan = 13;
+      td.textContent = d.status === 'loading' ? 'Loading…' : (d.status === 'error' ? 'The parcel data did not load.' : '—');
+      tr.appendChild(td);
+      tb.replaceChildren(tr);
+      return;
+    }
+    const cur = window.pdRow(d);
+    const cols = ['parcels', 'massgis_parcels', 'parcels_minus_massgis', 'massgis_file_date', 'median_sqft', 'mean_sqft',
+      'largest_sqft', 'smallest_sqft', 'smallest_built_sqft', 'parcels_per_sqmi', 'parcels_per_1000_residents', 'parcel_area_pct_of_land'];
+    const srt = window.pdSort, sc = srt.col;
+    const rows = window.pdRows(d).slice().sort((a, b) => {
+      const va = a[sc], vb = b[sc];
+      if (va === null || va === undefined) return 1;
+      if (vb === null || vb === undefined) return -1;
+      return (typeof va === 'number' && typeof vb === 'number' ? va - vb : String(va).localeCompare(String(vb))) * srt.dir;
+    });
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      if (cur && r.muni_id === cur.muni_id) tr.className = 'pd-on';
+      const name = document.createElement('td');
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = r.name;
+      b.onclick = () => {
+        window.pdSelect(r.muni_id);
+        const top = document.getElementById('summary');
+        if (top) top.scrollIntoView({ block: 'start' });
+      };
+      name.appendChild(b);
+      tr.appendChild(name);
+      cols.forEach((c) => {
+        const td = document.createElement('td');
+        td.textContent = window.pdFmt(r[c], c);
+        tr.appendChild(td);
+      });
+      return tr;
+    }));
+  });
+</script>

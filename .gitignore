@@ -1,0 +1,8 @@
+# MassGIS downloads (re-fetched by the scripts)
+data/raw/
+# artifact upload working files
+dashboard/db/
+dashboard/assets.json
+cmp.json
+__pycache__/
+*.pyc
