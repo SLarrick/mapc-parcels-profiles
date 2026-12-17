@@ -2,7 +2,9 @@
 
 Per-municipality parcel summary metrics for the 101 MAPC municipalities. The dashboard pilot shows the 16 North Shore Task Force (NSTF) towns.
 
-Dashboard: https://claude.ai/artifact/W5FHfA9yJjBLM7N9c2aFbu
+Dashboard:
+- Website (GitHub Pages): https://slarrick.github.io/mapc-parcels-profiles/
+- Claude artifact (for testing and comments): https://claude.ai/artifact/W5FHfA9yJjBLM7N9c2aFbu
 
 Product requirements, decisions and validation results: [PRD.md](PRD.md).
 
@@ -35,3 +37,24 @@ The dashboard page itself is in `dashboard/` (`index.html`, `fonts.css` with Ope
 ## Expanding to all 101 municipalities
 
 `data/dashboard_towns.json` already holds all 101 towns. Run `build_map_files.py` and `validate_massgis.py` with the other towns' ids, upload the map files and add a `map_<muni_id>` dataset for each, then change the `subregion === 'NSTF'` filter in `pdRows` (or replace it with a subregion picker).
+
+## Website (GitHub Pages)
+
+`dashboard/index.html` is the single source for both the Claude artifact and the website.
+
+- `scripts/build_site.py` wraps it in a full page and copies the data into `_site/`.
+- The page runs on `site/dash-lite.js`, a small stand-in for the Claude dashboard runtime, and on d3 7.9.2 in `site/vendor/` (ISC license).
+- `.github/workflows/pages.yml` rebuilds and deploys on every push to `main`.
+
+To preview locally:
+
+```bash
+python3 scripts/build_site.py
+```
+
+```bash
+python3 -m http.server -d _site 8000
+```
+
+The site needs no build tools beyond Python's standard library.
+

@@ -6,3 +6,4 @@ dashboard/assets.json
 cmp.json
 __pycache__/
 *.pyc
+_site/

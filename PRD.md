@@ -3,7 +3,9 @@
 **Version 3. Updated December 17, 2026.**
 
 - **Status:** pilot live for the 16 North Shore Task Force (NSTF) towns. Data is computed for all 101 MAPC municipalities.
-- **Dashboard:** https://claude.ai/artifact/W5FHfA9yJjBLM7N9c2aFbu (private until shared)
+- **Dashboard:**
+  - Website: https://slarrick.github.io/mapc-parcels-profiles/ (GitHub Pages)
+  - Claude artifact, for testers' comments: https://claude.ai/artifact/W5FHfA9yJjBLM7N9c2aFbu (private until shared)
 
 ## 1. Goal
 
@@ -119,6 +121,10 @@ build_map_files.py     → data/maps/map_<muni_id>.json       (simplified outlin
 
 The dashboard (`dashboard/index.html`) reads `dashboard_towns.json` and one map file per town. The histogram is computed in the page from the map file.
 
+The same page is published two ways:
+- as the Claude artifact
+- as a static website: `build_site.py` builds it into `_site/`, and a GitHub Actions workflow deploys it to GitHub Pages
+
 ## 8. Validation results (NSTF)
 
 - **Parcel counts:** 14 of 16 towns match MassGIS exactly.
@@ -157,3 +163,4 @@ The dashboard (`dashboard/index.html`) reads `dashboard_towns.json` and one map 
   - Default map view shows the whole town.
   - Download parcels menu with GeoJSON, GeoPackage and light GeoJSON.
   - This PRD.
+- **v3.2:** static website on GitHub Pages, built from the same page as the artifact (see README).
